@@ -4,6 +4,19 @@ One section per released version, newest first. The heading is `## <version> - <
 version matches `APP_VERSION` in `capjump/__init__.py`. The app shows these notes under
 Menu > Help > What's new, and `tools/make_release.py` copies a section into the GitHub release.
 
+## 1.4.0 - 30 November 2026
+
+### New
+
+- **Home in the route box:** type *Home* as the origin or destination to plan a trip home or
+  out of home through your Wanderer chain. The app picks the exit with the fewest jumps; at the
+  same jumps a chain without warnings wins, then the one with the fewest holes. The holes
+  between the exit and home are rows in the route table, with each hole's type and warnings,
+  and the route is planned again whenever the chain changes.
+- **Contract scanner:** *Nearest exit* is now *Home*. Each contract is totalled to the exit that
+  gets it home, ranked the same way, and *Plan route* plans the trip all the way home. Point at
+  an exit for its holes and warnings.
+
 ## 1.3.2 - 30 November 2026
 
 ### Improvements

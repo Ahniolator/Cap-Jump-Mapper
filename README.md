@@ -16,13 +16,15 @@ Nothing to install · Updates itself
 - **Your chain, in jump range.** Every k-space exit your chain opens into, checked hole by hole
   against your hull, with a jump range ring drawn from each one. Mass-reduced and end-of-life
   holes are flagged. Your chain is re-read every minute.
+- **Routes all the way home.** Type *Home* as your destination (or origin) and it picks the
+  exit that gets you there in the fewest jumps, then lists the holes from that exit home.
 - **An alert when the right exit opens.** Watch your staging systems and get a Windows
   notification when a new exit opens within a set number of jumps of one, even with the window
   closed to the tray.
 - **A kill watch for cap moves.** Flag an exit before a move and get an alert for every kill on
   the holes leading to it.
 - **Contracts priced to your door.** Screenshot EVE's contract search and paste it in. Every hull
-  is ranked by its price plus the fuel to fly it to your destination or to your nearest exit.
+  is ranked by its price plus the fuel to fly it to your destination or home.
 - **Undocks you can trust.** Every stop comes with the best station to dock in, rated safe,
   questionable or kickout.
 - **Trouble on the map.** Live incursions and kill hotspots, and routes that steer around
@@ -43,8 +45,8 @@ any route on Dotlan in one click. Fuel is worked out the same way, so the number
    most. A short tour of the window follows.
 3. **Plan a route.** Type a system in each card of the route box at the top, or paste a Dotlan
    link.
-4. **Connect Wanderer (optional).** See [Wanderer](#wanderer) below. Then right-click any exit in
-   the Wanderer panel and choose *Plan route from this exit*.
+4. **Connect Wanderer (optional).** See [Wanderer](#wanderer) below. Then type *Home* in the
+   route box to plan a trip home or out of home.
 
 ## Wanderer
 
@@ -55,6 +57,11 @@ encrypted on your computer.
 - **Exits:** your chain starts from systems with the **Home** status. An exit is listed only if
   every hole on the way is big enough for your ship, and the *Size* column shows the largest
   hull that fits through. Each exit shows how many jumps it is from your destination.
+- **Home in the route box:** use *Home* as the origin or destination. The exit with the fewest
+  jumps wins; at the same jumps, a chain without warnings, then the one with the fewest holes.
+  The holes show in the route table after the exit (or before it, leaving home), and the route
+  is planned again when your chain changes. Right-click an exit and choose *Plan route from
+  this exit* to use a particular one.
 - **Hull rules:** titans and supercarriers can't use wormholes. Exits into high-sec are only
   listed for jump freighters and Black Ops.
 - **Exit alerts** (☰ → Settings → Alerts & tray): pick the systems to watch, each with its own
@@ -71,8 +78,8 @@ encrypted on your computer.
 2. Click *Scan contracts* at the bottom of the side panel and press Ctrl+V.
 
 Every contract is listed with its price, jumps, fuel cost and total to your destination,
-cheapest first. If you use Wanderer, switch on *Nearest exit* to price the trip to your closest
-exit instead.
+cheapest first. If you use Wanderer, switch on *Home* to price the trip home instead, through
+the exit with the fewest jumps.
 Values the app isn't sure it read correctly are shown in amber; double-click one to correct it.
 *Plan route* loads the selected trip.
 
