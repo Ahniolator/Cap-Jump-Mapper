@@ -2,7 +2,7 @@
 
 **Built by wormholers, for wormholers.**
 
-A jump planner for capitals and jump freighters that gives you the route, the fuel, the fatigue
+A jump planner for capitals, black ops, and jump freighters that gives you the route, the fuel, the fatigue
 and a safe station at every stop. Connect your Wanderer map and it also finds every exit your
 chain opens into that your capital can fit through, and plans the jumps from there.
 
