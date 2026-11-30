@@ -2,9 +2,9 @@
 
 **Built by wormholers, for wormholers.**
 
-A jump planner for capitals, black ops, and jump freighters that gives you the route, the fuel, the fatigue
-and a safe station at every stop. Connect your Wanderer map and it also finds every exit your
-chain opens into that your capital can fit through, and plans the jumps from there.
+A jump planner for capitals, Black Ops, and jump freighters that gives you the route, the fuel,
+the fatigue and a safe station at every stop. Connect your Wanderer map and it also finds every
+exit your chain opens into that your capital can fit through, and plans the jumps from there.
 
 [**Download for Windows**](https://github.com/Ahniolator/Cap-Jump-Mapper/releases/latest) · Free ·
 Nothing to install · Updates itself
@@ -142,7 +142,12 @@ or your characters. Your settings are kept in `%LOCALAPPDATA%\CapitalJumpPlanner
 ## Credits
 
 Map and ship data is from CCP's Static Data Export, via [Fuzzwork](https://www.fuzzwork.co.uk/dump/).
-Live data is from [ESI](https://esi.evetech.net/), and undock ratings are from
-[jambeeno.com/sta](https://jambeeno.com/sta). The contract reader uses
+Live data is from [ESI](https://esi.evetech.net/). Undock ratings are from
+[Jambe's EVE Kickout Station Guide](https://jambeeno.com/sta) by Jambe N'det
+([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)), based on Larenon en Marland's Station
+Cyno Placement Guide, and applied to every NPC station of each type. The contract reader uses
 [RapidOCR](https://github.com/RapidAI/RapidOCR) and [ONNX Runtime](https://github.com/microsoft/onnxruntime).
-EVE Online is a trademark of CCP hf.
+
+© 2014 CCP hf. All rights reserved. "EVE", "EVE Online", "CCP", and all related logos and images
+are trademarks or registered trademarks of CCP hf., now Fenris Creations ehf.
+Capital Jump Planner is not made, endorsed or supported by CCP or Fenris Creations.

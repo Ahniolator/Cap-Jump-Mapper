@@ -36,8 +36,9 @@ if that can't be written.
 
 ## Updates
 
-The built exe asks GitHub once a day whether there is a newer release. This is one
-unauthenticated request to `api.github.com` for the repository in `UPDATE_REPO`
+The built exe asks GitHub at every start whether there is a newer release (unless the user
+turned *Check for updates at start-up* off), and doesn't offer a version the user chose to skip
+again. This is one unauthenticated request to `api.github.com` for the repository in `UPDATE_REPO`
 (`capjump/__init__.py`); while that is empty, the app never checks. When run from source, it
 never checks by itself.
 
@@ -66,12 +67,15 @@ never checks by itself.
 | Data | Source |
 | --- | --- |
 | Systems, coordinates, gates, NPC stations, ship jump attributes and traits, type names | CCP Static Data Export via the [Fuzzwork CSV dump](https://www.fuzzwork.co.uk/dump/latest/csv/) |
-| Undock rating per station model | [jambeeno.com/sta](https://jambeeno.com/sta), with an embedded snapshot as the fallback |
+| Undock rating per station model | [jambeeno.com/sta](https://jambeeno.com/sta) (CC BY 4.0, Jambe N'det), with an embedded snapshot as the fallback. Attribution in About, the README and `THIRD_PARTY_NOTICES.txt` |
 | Incursions, kills and jumps in the last hour, sovereignty | CCP [ESI](https://esi.evetech.net/) public endpoints, at most once every 15 minutes |
 | Killmails for the cap move kill watch | The user's Wanderer server (`/api/map/systems-kills`), only while a cap move is flagged |
 | Contracts | Windows.Media.Ocr, then PaddleOCR's English text-line model ([RapidOCR](https://github.com/RapidAI/RapidOCR)'s ONNX conversion, Apache-2.0) run by [ONNX Runtime](https://github.com/microsoft/onnxruntime) (MIT). Licences in `capjump/data/THIRD_PARTY_NOTICES.txt` |
 
 Dotlan has no public API, so the app links to Dotlan rather than scraping it.
+
+CCP's Developer License Agreement (section 7.1) requires its copyright notice in the app:
+`dialogs.CCP_NOTICE`, shown in About, and repeated in the README.
 
 To rebuild the bundled data: `.venv\Scripts\python.exe -m capjump.sde_builder` (the same as
 ☰ → File → Update static data).
