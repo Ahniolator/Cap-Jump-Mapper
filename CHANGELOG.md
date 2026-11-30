@@ -1,0 +1,172 @@
+# Changelog
+
+One section per released version, newest first. The heading is `## <version> - <date>`; the
+version matches `APP_VERSION` in `capjump/__init__.py`. The app shows these notes under
+Menu > Help > What's new, and `tools/make_release.py` copies a section into the GitHub release.
+
+## 1.3.2 - 30 November 2026
+
+### Improvements
+
+- **About** has a *Legal* section with CCP's copyright notice. CCP hf. is now Fenris Creations
+  ehf.
+- **Undock ratings** credit *Jambe's EVE Kickout Station Guide* by Jambe N'det (CC BY 4.0), in
+  About and under *Third-party notices*.
+- **Updates:** the app checks for a new version every time it starts, not once a day. *Skip
+  this version* still stops it from offering that version again.
+
+## 1.3.1 - 29 November 2026
+
+### New look
+
+- **One command bar** across the top: pilot, ship, route, options and the live data mark. The
+  map, the route table and the side column are rounded panels, and the side column switches
+  between *System* and *Wanderer*.
+- **Route box:** each system is a card. Drag a card to reorder the route; *+ Waypoint* adds a
+  system as the new destination, as in EVE (up to 6 waypoints); ↔ swaps origin and
+  destination.
+- **Pilot and ship:** click either box for its list. The pilot list ends with `<Create new>`;
+  right-click the pilot box to edit skills.
+- **Route table:** the dot before a station is its undock rating; point at it for the runway.
+  Jumps in the last hour, sovereignty and stargate jumps moved to tooltips and the System
+  panel.
+- **One menu** under the ☰ button (File, Settings, Help) replaces the menu bar. Messages show
+  briefly in the bottom-left corner instead of a status bar.
+
+### Improvements
+
+- **Contract scanner:** *Scan contracts* is now under the side column. *Nearest exit* totals
+  each contract to the nearest Wanderer exit your ship fits through instead of a destination.
+- **Tour:** each step outlines only what it describes, and a new install sees an example route
+  during the tour.
+- **Live data:** click the *Live* mark to refresh.
+- The window title shows the app's version.
+- *Open user data folder* and *Copy error report* moved to Help → About.
+
+### Removed
+
+- **Keyboard shortcuts** (F5, Ctrl+Enter, Ctrl+Shift+C/O/V, Ctrl+,) and the Route menu: every
+  action is a button, and the route plans by itself. Paste a Dotlan link into a system field
+  to open it.
+- **Copy as EVE links:** EVE drops links from pasted text, so they never worked in game.
+- Right-click entries that repeated a click (system details, jump range, fit route).
+
+## 1.3.0 - 28 November 2026
+
+### New
+
+- **Contract scanner:** the button under the route table (or Route menu, Ctrl+Shift+V). Paste,
+  open or drop a screenshot of EVE's contract search and each contract is listed with its system,
+  price, jumps and fuel to your destination, fuel cost, total, and the nearest Wanderer exit.
+  - The trips are for the ship typed in the search box, with your pilot's skills. If *Exact
+    type match* isn't ticked in the screenshot, a warning says that some contracts may not
+    contain that ship.
+  - Plan route puts a contract's trip in the main window; Copy table copies the list.
+  - The screenshot is read on your computer by Windows' own text recognition and an English
+    text model (PaddleOCR) that reads the game's font reliably. A value it isn't sure of is
+    shown in amber and can be corrected with a double-click.
+
+## 1.2.0 - 19 November 2026
+
+### New
+
+- **First-start setup:** a new install asks for your pilot, their jump skills and your main ship,
+  and what closing the window does, before the app opens.
+- **Guided tour:** a walk through the main features on the real window, right after the setup
+  and any time from Help → Take the tour.
+- **Open user data folder:** in the Help menu, for your settings and the error log.
+- **Themes:** three dark (Midnight, the original look and still the default; Graphite; Abyss)
+  and four light (Daylight; Parchment; Blossom, pale pink; Sage, pale green), in Settings →
+  Map & display. They apply at once, and the map stays dark in every theme.
+- **Colour-blind friendly mode:** in Settings → Map & display. Undock ratings get symbols
+  (✓ Safe, ! Questionable, ✕ Kickout) and colours that stay apart for red-green colour
+  blindness.
+- **Copy error report:** in the Help menu and on the error message, for pasting to the
+  developer. It leaves out your Windows user name.
+- **Open Dotlan link:** in the Route menu (Ctrl+Shift+O), or paste a Dotlan link into a system
+  field. A Dotlan route or jump range opens in the app, with a preview first.
+- **EVE links:** Route → Copy route as EVE links, and *Copy EVE link* on the map's and the route
+  table's right-click menus. Pasted into EVE, systems and stations become links.
+
+### Improvements
+
+- **Settings on one page:** pilots, routing, map and display, Wanderer, and alerts and tray are
+  sections of one scrolling page instead of tabs. The Settings menu still opens each section.
+
+## 1.1.1 - 17 November 2026
+
+### Fixes
+
+- **Fuel:** fuel per jump is rounded down, as Dotlan does, so the Fuel column matches Dotlan.
+- **Map:** no longer goes blank after the window is made very small.
+- **Live data:** if ESI fails (daily downtime, no connection), the parts that failed keep the
+  data the app already had instead of going empty. The tooltip says which.
+- **Wanderer:** the To dest. column updates when the live incursion list changes.
+- **Pilot names** with `<` or `&` show correctly in Settings.
+
+### Improvements
+
+- **Live data age:** the line under the route table shows how old the data is, in amber once it
+  is over an hour old.
+- **Automatic refresh:** live data refreshes by itself once it is 30 minutes old, and still never
+  more than once every 15 minutes.
+- **Settings folder:** pilots, settings and caches are now kept in
+  `%LOCALAPPDATA%\CapitalJumpPlanner` (or `Documents\CapitalJumpPlanner` if that can't be
+  written) instead of next to the exe. Your existing data is copied there the first time you
+  start this version.
+- **Error log:** unexpected errors are saved to `error.log` in that folder, and the app tells you
+  once.
+- **Read-only folder:** if the exe's folder can't be written to (for example under Program
+  Files), the update dialog explains why the app can't update itself there.
+
+## 1.1.0 - 16 November 2026
+
+### Updates
+
+- **Automatic updates:** the app checks GitHub once a day for a new version, shows what changed
+  and installs it with one click.
+- **What's new:** these notes are shown once after an update and any time from the Help menu.
+
+### Wanderer
+
+- **Exits:** reads your Wanderer map every 60 s and lists the k-space exits linked to Home that
+  the selected ship fits through.
+- **Jump range:** each usable exit gets a teal marker and a range ring, with the systems in range
+  highlighted.
+- **Subcapital exits:** an option lists every exit linked to Home, with a Size column for the
+  largest hole size that reaches it.
+- **Black Ops:** they fit large holes and can use high-sec exits.
+- **Labels:** exits show their name or tag from the Wanderer map, for example "9-ZA4Z (241)".
+
+### Alerts
+
+- **Exit alerts:** a Windows notification when a new exit opens within a set number of cyno jumps
+  of a watched system. Each watch has its own hull and Jump Drive Calibration level.
+- **Cap move kill watch:** flag an exit and get alerts for new kills on the hole route or one
+  connection off it.
+- **Tray:** closing the window hides the app to the tray, which has a menu with an alerts switch
+  and snooze.
+
+### Map
+
+- **Incursions:** drawn as olive-gold nebula clouds.
+- **Kill hotspots:** systems with more than 20 kills an hour get a disc that grows from
+  amber-orange to red at 100.
+- **Trade hubs:** Jita, Amarr, Dodixie, Rens and Hek always show a yellow triangle and a yellow
+  name.
+
+### Interface
+
+- **Settings dialog:** pilots, routing, map and display, the Wanderer connection, and alerts and
+  tray are in one dialog in the menu bar.
+- **Compact layout:** below 1200 px wide, the System and Wanderer panels move under the map.
+- **Route status line:** replaces the Plan route button, since routes update automatically.
+- **Route table:** columns reordered, with docking before activity and jump numbers before
+  sovereignty.
+- **Icon:** new app icon showing the amber route with a blue range ring.
+
+## 1.0.0
+
+- **Route planner:** Dotlan-style capital jump routes with fuel, cooldown and fatigue per jump.
+- **Station safety:** undock "kickout" ratings for every NPC station.
+- **Live data:** incursions, kills, jumps and sovereignty from ESI.
