@@ -1,0 +1,117 @@
+# UI conventions
+
+Rules for every label, table, dialog and notification in the app. Follow them when adding or
+changing anything the user sees.
+
+## Capitalization
+
+- Sentence case everywhere: "Best station", not "Best Station".
+- A capital starts every label, every line, and every fragment that follows a separator
+  (` · `, `:`, `|`) or a symbol (`⚠`, `⚑`): "Labels: Near cursor", "Route up to date · 9 jumps",
+  "⚠ Incursion".
+- Lowercase stays inside parentheses, after a comma, and in formulas ("Max range = ship base
+  range × ...").
+- Text assembled at run time goes through `capjump.text.cap()` so a fragment that lands after a
+  separator still starts with a capital.
+
+## Counts
+
+- Use `capjump.text.plural(n, "jump")` for anything counted. Never "1 jumps" or "error(s)".
+
+## Wording
+
+- Don't describe what a control does when its label already says it. No intro paragraphs, no
+  notes that restate a setting.
+- Usage hints ("Double-click to...", "Right-click to...") go in a tooltip, not in a label.
+- Visible explanatory text is kept only where the user can't continue without it: set-up steps
+  (the Wanderer API token), warnings and errors.
+- A status is one line, led by a dot in its colour (green, amber, red, or muted when off). Its
+  explanation goes in the tooltip.
+- Placeholders are short and capitalized: "Waypoint".
+
+## Tables
+
+- Column order follows the route table: identity (system, sec, region), docking (best station,
+  with its undock rating as a dot before the name), activity (kills), jump numbers (LY, fuel,
+  cooldown, fatigue). Another table showing the same data uses the same order.
+- Rows are separated by a thin line only: no grid, no striping. Headers are small and muted,
+  aligned like their column. Secondary columns (region, cooldown, fatigue) are `theme.MUTED`.
+- What doesn't earn a column goes in the cell's tooltip (jumps in the last hour, sovereignty,
+  stargate jumps) and in the System panel.
+- A mark before a cell's text (row number, rating dot) is drawn by `widgets.PrefixDelegate`; a
+  list of two-line rows (stations, Wanderer exits) by `widgets.RowDelegate`.
+- Numbers are right-aligned.
+- A cell shows the short form (station name only); the full text goes in the tooltip or the
+  opened drop-down.
+- Explain a non-obvious header with a header tooltip, not a longer header.
+
+## Alignment and spacing
+
+- Every size comes from `ui_scale.px()` or the theme's `s()`. No literal pixel values.
+- Inputs and buttons share one control box in `theme.py` (`CONTROL_PX` plus padding and border),
+  so controls on a row are the same height. Don't set heights per widget. Spin boxes keep the
+  native frame and are matched to the row in `_apply_ui_scale`.
+- Form labels beside a one-line field are made with `widgets.form_label()`, which centres them on
+  the field.
+- A form with a word-wrapped label uses `QGridLayout`, not `QFormLayout`.
+- The System and Wanderer panels are built on `widgets.SidePanel`: one column, where lists run
+  edge to edge (so a selected row does too) and everything else is added with `add()`, which
+  insets it.
+
+## Layout
+
+- The main window is a command bar, the map over the route sheet, and the side column. The
+  map, the sheet and the column are rounded cards (`CARD_RADIUS`) apart by `CARD_GAP` on the
+  window's background; a list inside a card keeps clear of its rounded corners. No group
+  boxes: a section is a small muted heading (`system_panel.heading()`), in dialogs a
+  `QGroupBox`, which the theme draws as a heading over a thin line.
+- Controls that belong together on the command bar share one rounded box (`widgets.chip()`),
+  with borderless controls inside. A chip around a drop-down opens it on a click anywhere in
+  the chip (`widgets.ChipClicks`), with the list under the whole chip (`widgets.ChipCombo`).
+- Decoration isn't a control: the arrows in the route box are labels, and swapping has its
+  own button.
+- Something that can be dragged looks like a card (`QLineEdit#stop` in the route box) with an
+  open-hand cursor, and while it moves a dashed gap (`#stopslot`) shows where it will land.
+- Icons are drawn by `icons.py` (line icons in the theme's colours, no image files). A button
+  that shows only an icon is made with `widgets.icon_button()` and says what it does in its
+  tooltip, starting with its name ("Copy route: Systems and stations as text").
+- There is no menu bar: the app's one menu (File, Settings, Help) is under the ☰ button at the
+  start of the command bar. Nothing goes in it that is already a button, and there are no
+  keyboard shortcuts besides the standard ones of a field or dialog (Ctrl+V, Esc, Enter).
+- A right-click menu holds only what a click on the same thing doesn't already do.
+- Settings that are changed rarely sit in a `widgets.Popover` under a button, not on the bar.
+- There is no status bar. `statusBar().showMessage()` still works: the message shows for its
+  time in a small box over the bottom-left corner.
+- A count on a tab is a badge (`Segmented.set_badge()`), not text in the label.
+
+## Colours
+
+- Colours come from `theme.py`. Wanderer exits are teal (`EXIT_COLOR`); warnings are amber
+  (`theme.WARN`); errors are red (`theme.BAD`); secondary text is `theme.MUTED`.
+- There are dark and light themes (`theme.THEMES`; Midnight is the default). Read colours as
+  `theme.NAME` when drawing, never `from .theme import NAME`, so they follow a theme switch.
+- Amber as text or a line is `theme.ACCENT`; amber as a fill (a primary button, a skill box) is
+  `theme.ACCENT_FILL`, with `theme.ON_ACCENT` text on it. They differ in the light themes.
+- An undock rating shown as text goes through `theme.safety_text()` (it adds the symbol in
+  colour-blind mode); text coloured only by a rating gets `theme.safety_prefix()` in front, and
+  a legend swatch is `theme.safety_mark()`. A rating is never colour alone in that mode.
+- Security status as text is `theme.sec_color()` (darker in the light themes); on the map it is
+  `theme.map_sec_color()`.
+- The map is a dark canvas in every theme: Inside the map use the `theme.MAP_*` colours, and
+  elsewhere never them.
+- Anything that writes a colour into a widget once (rich text, item colours, cached images)
+  is refreshed in `MainWindow.apply_theme`. A new one is added there, and the switch is
+  checked against a fresh start in that theme: `.build-tmp/shots/shoot_themes.py <out dir>`
+  compares the two pixel by pixel for every theme in parallel (a few seconds; add `--sizes`
+  for screenshots at the four checked sizes).
+- `tests/test_themes.py` holds every theme to Midnight's readability: Text colours at least
+  4.5:1 on every background; security and disabled text no lower than Midnight's. Light themes
+  go further: Text at least 14:1, secondary text 7:1, coloured text and security colours
+  `theme.LIGHT_COLOUR_RATIO` (6.5:1), borders 2.5:1 on the background.
+
+## Checking a UI change
+
+- Look at it in screenshots at 1500×920, 1920×1040, 1280×760 and 1100×700 (the last one is the
+  compact layout), plus every dialog that changed. `.build-tmp/redesign/shoot_c.py <out dir>
+  [theme] --sizes` takes them with canned live and Wanderer data, including both popovers.
+- Screenshot and test runs make no network calls.
