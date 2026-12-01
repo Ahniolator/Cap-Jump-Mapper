@@ -27,7 +27,7 @@ changing anything the user sees.
   (the Wanderer API key), warnings and errors.
 - A status is one line, led by a dot in its colour (green, amber, red, or muted when off). Its
   explanation goes in the tooltip.
-- Placeholders are short and capitalized: "Waypoint", "System", "Ship".
+- Placeholders are short and capitalized: "Waypoint", "System", "Ship", "Find system".
 - A link in a line of text (*Change*, *Clear*, *Set up in Settings*) is `theme.ACCENT_2`
   without an underline.
 - Menu paths are written from the button: "☰ → Help → About".
@@ -44,6 +44,7 @@ One name per thing, in every label, tooltip and message:
 - **Kills 1h** and **Jumps 1h** in tables and panels; the tooltip says "in the last hour".
 - **API key** for the Wanderer credential, as Wanderer calls it.
 - **Exit** for a k-space system the chain opens into, and for leaving the app.
+- **Move** for flying the route: *Start move*, *Jumped*, *End move*.
 
 ## What to show
 
@@ -51,7 +52,12 @@ One name per thing, in every label, tooltip and message:
   The route summary shows jumps, fuel, travel time and fatigue, and leaves light years to the
   tooltip. An exit row shows its jumps to the destination and its holes from home, not how
   many systems are in range.
-- A count nobody acts on isn't shown.
+- A count nobody acts on isn't shown. Nor is a column that would hold only dashes: The
+  exits' jumps to the destination are left out when the destination is Home.
+- The route's warnings share one line under its totals, a few words each ("Starts in
+  high-sec · Kickout dock in Tama · Refuel at T8T-RA"). The tooltip says each in full.
+- What a selection shows needs no option: The selected system's jump range shows with every
+  selection and goes with it.
 - A note that isn't a warning is `theme.MUTED`, not amber ("size not confirmed"). Amber and ⚠
   are for what changes a decision.
 - A button that can't do anything now is hidden when its row still makes sense without it
@@ -79,6 +85,9 @@ One name per thing, in every label, tooltip and message:
 - A table that sorts on a header click uses `widgets.SortHeader`: it draws the sort arrow
   beside the header's text (Qt draws it on the text of a right-aligned header).
 - Text that doesn't fit its cell ends in "…". It never runs under a mark or an arrow.
+- A table short of room first drops the column whose content is also elsewhere (the route
+  table's Region, which is in the tooltip and the System panel), and only then scrolls
+  sideways.
 
 ## Alignment and spacing
 
@@ -116,6 +125,11 @@ One name per thing, in every label, tooltip and message:
 - A right-click menu holds only what a click on the same thing doesn't already do. Two
   actions that differ in one word share a submenu ("Plan route" → "From exit", "To exit").
 - Settings that are changed rarely sit in a `widgets.Popover` under a button, not on the bar.
+- The map's controls float on it (`MainWindow._place_floats`): the view at the top left, the
+  search box (`widgets.SystemSearch`) and the labels at the top right, Fit route at the
+  bottom right. The search box only selects: It changes nothing on the route.
+- A mode that lasts (a move in progress) gets its own row under the route's totals, with
+  its buttons, and hides the button that started it.
 - There is no status bar. `statusBar().showMessage()` still works: the message shows for its
   time in a small box over the bottom-left corner.
 - A count on a tab is a badge (`Segmented.set_badge()`), not text in the label.
