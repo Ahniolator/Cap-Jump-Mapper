@@ -6,6 +6,8 @@ version matches `APP_VERSION` in `capjump/__init__.py`. The app shows these note
 
 ## 1.4.1 - 1 December 2026
 
+> **Pre-release:** Not on the Releases page yet.
+
 ### New
 
 - **Fuel bay check:** when a route needs more fuel than your ship's fuel bay holds, the summary
@@ -38,6 +40,8 @@ version matches `APP_VERSION` in `capjump/__init__.py`. The app shows these note
 - Double-clicking the first or last row of the route table no longer opens a message.
 
 ## 1.4.0 - 30 November 2026
+
+> **Pre-release:** Not on the Releases page yet.
 
 ### New
 
