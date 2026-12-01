@@ -5,7 +5,7 @@ changing anything the user sees.
 
 ## Capitalization
 
-- Sentence case everywhere: "Best station", not "Best Station".
+- Sentence case everywhere: "Fewest jumps", not "Fewest Jumps".
 - A capital starts every label, every line, and every fragment that follows a separator
   (` · `, `:`, `|`) or a symbol (`⚠`, `⚑`): "Labels: Near cursor", "Route up to date · 9 jumps",
   "⚠ Incursion".
@@ -24,16 +24,48 @@ changing anything the user sees.
   notes that restate a setting.
 - Usage hints ("Double-click to...", "Right-click to...") go in a tooltip, not in a label.
 - Visible explanatory text is kept only where the user can't continue without it: set-up steps
-  (the Wanderer API token), warnings and errors.
+  (the Wanderer API key), warnings and errors.
 - A status is one line, led by a dot in its colour (green, amber, red, or muted when off). Its
   explanation goes in the tooltip.
-- Placeholders are short and capitalized: "Waypoint".
+- Placeholders are short and capitalized: "Waypoint", "System", "Ship".
+- A link in a line of text (*Change*, *Clear*, *Set up in Settings*) is `theme.ACCENT_2`
+  without an underline.
+- Menu paths are written from the button: "☰ → Help → About".
+
+## Terms
+
+One name per thing, in every label, tooltip and message:
+
+- **Origin**, **destination** and **waypoint** for the systems you enter. *From* and *To* only
+  on small buttons. A **midpoint** is a system the planner chose.
+- **Ship**, not hull, for what is selected and flown.
+- **Station** for the column: it may be one you picked, so not "Best station".
+- **Undock rating** for safe, questionable and kickout.
+- **Kills 1h** and **Jumps 1h** in tables and panels; the tooltip says "in the last hour".
+- **API key** for the Wanderer credential, as Wanderer calls it.
+- **Exit** for a k-space system the chain opens into, and for leaving the app.
+
+## What to show
+
+- What is on screen is what a decision hangs on; what is only interesting goes in the tooltip.
+  The route summary shows jumps, fuel, travel time and fatigue, and leaves light years to the
+  tooltip. An exit row shows its jumps to the destination and its holes from home, not how
+  many systems are in range.
+- A count nobody acts on isn't shown.
+- A note that isn't a warning is `theme.MUTED`, not amber ("size not confirmed"). Amber and ⚠
+  are for what changes a decision.
+- A button that can't do anything now is hidden when its row still makes sense without it
+  (*Dock here*), not shown disabled.
+- A highlight on the map shows while it is the subject: The exits' jump range with the
+  Wanderer panel in front or a route that uses Home, the selected system's range with a
+  selection. The plates at the top left say what each colour is.
 
 ## Tables
 
-- Column order follows the route table: identity (system, sec, region), docking (best station,
+- Column order follows the route table: identity (system, sec, region), docking (the station,
   with its undock rating as a dot before the name), activity (kills), jump numbers (LY, fuel,
-  cooldown, fatigue). Another table showing the same data uses the same order.
+  cooldown, fatigue). Another table showing the same data uses the same order. A column
+  sorts by what its mark means (the station column by rating, then runway).
 - Rows are separated by a thin line only: no grid, no striping. Headers are small and muted,
   aligned like their column. Secondary columns (region, cooldown, fatigue) are `theme.MUTED`.
 - What doesn't earn a column goes in the cell's tooltip (jumps in the last hour, sovereignty,
