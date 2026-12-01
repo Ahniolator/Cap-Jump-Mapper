@@ -76,6 +76,9 @@ One name per thing, in every label, tooltip and message:
 - A cell shows the short form (station name only); the full text goes in the tooltip or the
   opened drop-down.
 - Explain a non-obvious header with a header tooltip, not a longer header.
+- A table that sorts on a header click uses `widgets.SortHeader`: it draws the sort arrow
+  beside the header's text (Qt draws it on the text of a right-aligned header).
+- Text that doesn't fit its cell ends in "…". It never runs under a mark or an arrow.
 
 ## Alignment and spacing
 
@@ -110,11 +113,19 @@ One name per thing, in every label, tooltip and message:
 - There is no menu bar: the app's one menu (File, Settings, Help) is under the ☰ button at the
   start of the command bar. Nothing goes in it that is already a button, and there are no
   keyboard shortcuts besides the standard ones of a field or dialog (Ctrl+V, Esc, Enter).
-- A right-click menu holds only what a click on the same thing doesn't already do.
+- A right-click menu holds only what a click on the same thing doesn't already do. Two
+  actions that differ in one word share a submenu ("Plan route" → "From exit", "To exit").
 - Settings that are changed rarely sit in a `widgets.Popover` under a button, not on the bar.
 - There is no status bar. `statusBar().showMessage()` still works: the message shows for its
   time in a small box over the bottom-left corner.
 - A count on a tab is a badge (`Segmented.set_badge()`), not text in the label.
+- The System and Wanderer panels are pages of one stack. A panel never calls `show()` on
+  itself (it would be drawn over the page in front); `MainWindow._show_side()` brings one to
+  the front.
+- Labels on the map never cover one another. The route's stops, the exits and the trade
+  hubs are placed together (`MapWidget._mark_boxes`, `_hub_boxes`): beside the marker where
+  there is room, and where there is none a midpoint shows only its number and an exit or hub
+  only its marker. The origin, destination and waypoints are always named.
 
 ## Colours
 
