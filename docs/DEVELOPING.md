@@ -15,8 +15,8 @@ the [README](../README.md); UI rules are in [UI_CONVENTIONS.md](UI_CONVENTIONS.m
 `build.bat` builds `dist\CapitalJumpPlanner.exe` from `CapitalJumpPlanner.spec`, which leaves out
 Qt parts the app never uses. Close any running copy of the app first.
 
-- The exe is one self-contained file of about 36 MB, with Python, Qt, numpy and the universe
-  data inside. At start-up it unpacks itself (about 85 MB) to `%TEMP%\_MEIxxxxxx` and deletes
+- The exe is one self-contained file of about 60 MB, with Python, Qt, numpy and the universe
+  data inside. At start-up it unpacks itself (about 140 MB) to `%TEMP%\_MEIxxxxxx` and deletes
   that on exit. Start-up takes about 3 seconds.
 - `CapitalJumpPlanner.exe --selftest` checks the packaged data, routing, SSL, Qt and the bundled
   changelog, and writes `selftest.log` to the user data folder. It makes no network calls.
@@ -89,3 +89,6 @@ To rebuild the bundled data: `.venv\Scripts\python.exe -m capjump.sde_builder` (
 - No jumps into high-sec (true sec ≥ 0.45), Pochven, Zarzakh or Jove regions.
 - Fatigue uses the ship's fatigue multiplier from the SDE: cooldown = max(fatigue/10, 1 + effLY),
   capped at 30 min; fatigue = max(fatigue, 10) × (1 + effLY), capped at 5 h.
+- Fuel bay: SDE attribute 1549, or `model.FUEL_BAY_M3` by ship group when the data file has
+  none (every ship in a group has the same bay). `Route.refuel_stops()` gives the stops to
+  leave with a full bay.

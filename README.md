@@ -14,7 +14,7 @@ Nothing to install · Updates itself
 ## What makes it different
 
 - **Your chain, in jump range.** Every k-space exit your chain opens into, checked hole by hole
-  against your hull, with a jump range ring drawn from each one. Mass-reduced and end-of-life
+  against your ship, with a jump range ring drawn from each one. Mass-reduced and end-of-life
   holes are flagged. Your chain is re-read every minute.
 - **Routes all the way home.** Type *Home* as your destination (or origin) and it picks the
   exit that gets you there in the fewest jumps, then lists the holes from that exit home.
@@ -23,7 +23,7 @@ Nothing to install · Updates itself
   closed to the tray.
 - **A kill watch for cap moves.** Flag an exit before a move and get an alert for every kill on
   the holes leading to it.
-- **Contracts priced to your door.** Screenshot EVE's contract search and paste it in. Every hull
+- **Contracts priced to your door.** Screenshot EVE's contract search and paste it in. Every ship
   is ranked by its price plus the fuel to fly it to your destination or home.
 - **Undocks you can trust.** Every stop comes with the best station to dock in, rated safe,
   questionable or kickout.
@@ -55,17 +55,21 @@ key. Then paste your server, map name and key into ☰ → Settings → Wanderer
 encrypted on your computer.
 
 - **Exits:** your chain starts from systems with the **Home** status. An exit is listed only if
-  every hole on the way is big enough for your ship, and the *Size* column shows the largest
-  hull that fits through. Each exit shows how many jumps it is from your destination.
+  every hole on the way is big enough for your ship. Each exit shows how many jumps it is from
+  your destination and how many holes it is from home; point at it for the hole size and the
+  rest. The exits' jump range shows on the map while the Wanderer tab is open or the route
+  uses Home.
 - **Home in the route box:** use *Home* as the origin or destination. The exit with the fewest
   jumps wins; at the same jumps, a chain without warnings, then the one with the fewest holes.
   The holes show in the route table after the exit (or before it, leaving home), and the route
   is planned again when your chain changes. Right-click an exit and choose *Plan route from
   this exit* to use a particular one.
-- **Hull rules:** titans and supercarriers can't use wormholes. Exits into high-sec are only
+- **Ship rules:** titans and supercarriers can't use wormholes. Exits into high-sec are only
   listed for jump freighters and Black Ops.
+- **Wormholes between k-space systems:** a hole on your Wanderer map that joins two k-space
+  systems shows on the map as a teal arc, if your ship fits through it.
 - **Exit alerts** (☰ → Settings → Alerts & tray): pick the systems to watch, each with its own
-  hull, skills and number of jumps. All the exits that open in one refresh come in one
+  ship, skills and number of jumps. All the exits that open in one refresh come in one
   notification.
 - **Cap move kill watch:** right-click an exit and choose *Cap move: Watch this route for kills*.
   You get an alert for any kill on the holes leading to that exit, or one hole off them. This
@@ -73,7 +77,7 @@ encrypted on your computer.
 
 ## Contract scanner
 
-1. In EVE, search contracts for a hull, such as "Rhea", and take a screenshot of the results.
+1. In EVE, search contracts for a ship, such as "Rhea", and take a screenshot of the results.
    The column headers must be in it, and the client must be in English.
 2. Click *Scan contracts* at the bottom of the side panel and press Ctrl+V.
 
@@ -98,7 +102,9 @@ The screenshot is read on your computer and is never saved or sent anywhere.
 - **More options** (the sliders button): the fatigue you already have, kickout stations and
   incursions, and a jump range ring.
 - **Alternative midpoints:** double-click a row in the table to see every other system that
-  works as that jump.
+  works as that jump, and the fuel each one adds or saves.
+- **Fuel bay:** if the route needs more fuel than your ship's fuel bay holds, the line over
+  the table says where to refuel.
 - Use the buttons over the table to copy the route as text or open it on Dotlan.
 
 ## The route table
@@ -111,7 +117,8 @@ light years, fuel, cooldown and fatigue. The dot before a station is its undock 
 - **Red (Kickout):** undocking leaves you outside docking range.
 
 Click a station to choose a different one, or click a system to see all its stations in the
-System panel. The app remembers your choice.
+System panel. The app remembers your choice. With nothing selected, the System panel shows your
+destination.
 
 ## The map
 
@@ -133,7 +140,7 @@ or your characters. Your settings are kept in `%LOCALAPPDATA%\CapitalJumpPlanner
 
 ## Troubleshooting
 
-- **The app won't start:** the drive Windows uses for temporary files needs about 85 MB free.
+- **The app won't start:** the drive Windows uses for temporary files needs about 140 MB free.
 - **After an EVE expansion:** choose ☰ → File → *Update static data*.
 - **Something went wrong:** use *Copy error report* in ☰ → Help → About and send it to the
   developer. Your Windows user name is removed from the report.
@@ -144,7 +151,7 @@ or your characters. Your settings are kept in `%LOCALAPPDATA%\CapitalJumpPlanner
 - **Fuel** includes Jump Fuel Conservation and ship bonuses, rounded per jump as Dotlan does.
   Jump Drive Economizer modules aren't counted.
 - You can jump out of high-sec but not into it, nor into Pochven, Zarzakh or Jove regions.
-- **Fatigue and cooldown** are estimates that assume you jump as soon as each cooldown ends.
+- **Fatigue, cooldown and travel time** are estimates that assume you jump as soon as each cooldown ends.
 
 ## Credits
 

@@ -2,7 +2,40 @@
 
 One section per released version, newest first. The heading is `## <version> - <date>`; the
 version matches `APP_VERSION` in `capjump/__init__.py`. The app shows these notes under
-Menu > Help > What's new, and `tools/make_release.py` copies a section into the GitHub release.
+☰ → Help → What's new, and `tools/make_release.py` copies a section into the GitHub release.
+
+## 1.4.1 - 1 December 2026
+
+### New
+
+- **Fuel bay check:** when a route needs more fuel than your ship's fuel bay holds, the summary
+  says where to refuel, or how much more to carry in the cargo hold. The summary also names the
+  isotope your ship burns.
+- **Wormholes between k-space systems:** a wormhole on your Wanderer map that joins two k-space
+  systems shows on the map as a teal arc, if your ship fits through it. Point at either system
+  for the hole's type and warnings.
+- **Travel time** is in the route summary. Total light years moved to its tooltip.
+
+### Improvements
+
+- **Wanderer exits:** each exit shows how many holes it is from home. *Size not confirmed* is a
+  quiet note and no longer an amber warning, and when Home picks an exit, a chain with only that
+  note ranks ahead of one with a real warning.
+- **Map:** the exits' jump range shows only while the Wanderer tab is open or the route uses
+  Home. The lines at the top left say what each colour is.
+- **System panel:** with nothing selected, it shows your destination. *Dock here* shows only
+  when you select a different station.
+- **Contract scanner:** 9 columns, down from 14. Region, light years, fuel units and issuer
+  are in tooltips, and the exit shows with its jumps.
+- **Alternative midpoints:** 7 columns, down from 12. The dot before a station is its undock
+  rating, and *Fuel* shows what each midpoint adds or saves against the current one.
+- **One name per thing:** *Station*, *Waypoint*, *Ship*, *API key* and *Undock rating*
+  everywhere, and shorter labels and placeholders.
+
+### Fixed
+
+- **Alerts & tray:** the *JDC* drop-down of a watched system showed no value.
+- Double-clicking the first or last row of the route table no longer opens a message.
 
 ## 1.4.0 - 30 November 2026
 
