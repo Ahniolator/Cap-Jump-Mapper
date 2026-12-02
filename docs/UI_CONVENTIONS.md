@@ -45,6 +45,7 @@ One name per thing, in every label, tooltip and message:
 - **API key** for the Wanderer credential, as Wanderer calls it.
 - **Exit** for a k-space system the chain opens into, and for leaving the app.
 - **Move** for flying the route: *Start move*, *Jumped*, *End move*.
+- **Kill watch** for the alerts on kills along a route's holes. Not "cap move".
 
 ## What to show
 
@@ -130,6 +131,8 @@ One name per thing, in every label, tooltip and message:
   bottom right. The search box only selects: It changes nothing on the route.
 - A mode that lasts (a move in progress) gets its own row under the route's totals, with
   its buttons, and hides the button that started it.
+- What belongs to the route is switched on the route: *Kill watch* is a switch beside the
+  route's buttons, there only while the route goes through the chain.
 - There is no status bar. `statusBar().showMessage()` still works: the message shows for its
   time in a small box over the bottom-left corner.
 - A count on a tab is a badge (`Segmented.set_badge()`), not text in the label.

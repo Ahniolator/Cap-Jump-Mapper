@@ -69,7 +69,7 @@ never checks by itself.
 | Systems, coordinates, gates, NPC stations, ship jump attributes and traits, type names | CCP Static Data Export via the [Fuzzwork CSV dump](https://www.fuzzwork.co.uk/dump/latest/csv/) |
 | Undock rating per station model | [jambeeno.com/sta](https://jambeeno.com/sta) (CC BY 4.0, Jambe N'det), with an embedded snapshot as the fallback. Attribution in About, the README and `THIRD_PARTY_NOTICES.txt` |
 | Incursions, kills and jumps in the last hour, sovereignty | CCP [ESI](https://esi.evetech.net/) public endpoints, at most once every 15 minutes |
-| Killmails for the cap move kill watch | The user's Wanderer server (`/api/map/systems-kills`), only while a cap move is flagged |
+| Killmails for the kill watch | The user's Wanderer server (`/api/map/systems-kills`), only while a kill watch is on |
 | Contracts | Windows.Media.Ocr, then PaddleOCR's English text-line model ([RapidOCR](https://github.com/RapidAI/RapidOCR)'s ONNX conversion, Apache-2.0) run by [ONNX Runtime](https://github.com/microsoft/onnxruntime) (MIT). Licences in `capjump/data/THIRD_PARTY_NOTICES.txt` |
 
 Dotlan has no public API, so the app links to Dotlan rather than scraping it.
