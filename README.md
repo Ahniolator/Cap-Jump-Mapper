@@ -24,8 +24,8 @@ Nothing to install · Updates itself
 - **An alert when the right exit opens.** Watch your staging systems and get a Windows
   notification when a new exit opens within a set number of jumps of one, even with the window
   closed to the tray.
-- **A kill watch for cap moves.** Flag an exit before a move and get an alert for every kill on
-  the holes leading to it.
+- `Pre-release` **A kill watch for cap moves.** Switch on *Kill watch* on a route through your chain and get
+  an alert for every kill on its holes.
 - `Pre-release` **The move, jump by jump.** *Start move* puts the next system on your clipboard and counts
   down each cooldown, with a notification when it ends.
 - `Pre-release` **Contracts priced to your door.** Screenshot EVE's contract search and paste it in. Every ship
@@ -76,9 +76,10 @@ encrypted on your computer.
 - **Exit alerts** (☰ → Settings → Alerts & tray): pick the systems to watch, each with its own
   ship, skills and number of jumps. All the exits that open in one refresh come in one
   notification.
-- **Cap move kill watch:** right-click an exit and choose *Cap move: Watch this route for kills*.
-  You get an alert for any kill on the holes leading to that exit, or one hole off them. This
-  uses your Wanderer server's kill data.
+- `Pre-release` **Kill watch:** a route that uses Home has a *Kill watch* switch over its table. You get an
+  alert for any kill on the holes between home and the route's exit, or one hole off them. The
+  watch follows the route to another exit, and stays on until you switch it off or press
+  *Clear* in the Wanderer panel. This uses your Wanderer server's kill data.
 
 ## Contract scanner
 

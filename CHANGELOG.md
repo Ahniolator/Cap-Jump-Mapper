@@ -28,6 +28,9 @@ version matches `APP_VERSION` in `capjump/__init__.py`. The app shows these note
 
 - **Route warnings** share one line under the totals, a few words each. Point at the line for
   each one in full.
+- **Kill watch** is a switch over a route that goes through your chain, in place of the exit's
+  right-click option. It follows the route when your chain changes and the route goes through
+  another exit.
 - **Wanderer exits:** each exit shows how many holes it is from home. *Size not confirmed* is a
   quiet note and no longer an amber warning, and when Home picks an exit, a chain with only that
   note ranks ahead of one with a real warning. With Home as the destination, the column of
