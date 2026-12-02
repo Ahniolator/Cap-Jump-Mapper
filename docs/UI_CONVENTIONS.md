@@ -124,7 +124,8 @@ One name per thing, in every label, tooltip and message:
   start of the command bar. Nothing goes in it that is already a button, and there are no
   keyboard shortcuts besides the standard ones of a field or dialog (Ctrl+V, Esc, Enter).
 - A right-click menu holds only what a click on the same thing doesn't already do. Two
-  actions that differ in one word share a submenu ("Plan route" → "From exit", "To exit").
+  actions that differ in one word share a submenu ("Plan route" → "From exit", "To exit",
+  "From Home via exit", "To Home via exit").
 - Settings that are changed rarely sit in a `widgets.Popover` under a button, not on the bar.
 - The map's controls float on it (`MainWindow._place_floats`): the view at the top left, the
   search box (`widgets.SystemSearch`) and the labels at the top right, Fit route at the

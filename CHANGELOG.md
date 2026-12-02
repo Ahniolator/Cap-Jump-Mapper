@@ -4,6 +4,15 @@ One section per released version, newest first. The heading is `## <version> - <
 version matches `APP_VERSION` in `capjump/__init__.py`. The app shows these notes under
 ☰ → Help → What's new, and `tools/make_release.py` copies a section into the GitHub release.
 
+## 1.4.2 - 1 December 2026
+
+### New
+
+- **Home through a chosen exit:** right-click an exit for *Plan route* → *From Home via exit*
+  or *To Home via exit*. The route box gets *Home* with that exit beside it, and your
+  destination (or origin, going home) and waypoints stay. An exit next to *Home* in the route
+  box is always the one used, even where another has fewer jumps.
+
 ## 1.4.1 - 1 December 2026
 
 ### New

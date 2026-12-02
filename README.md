@@ -64,8 +64,9 @@ encrypted on your computer.
 - **Home in the route box:** use *Home* as the origin or destination. The exit with the fewest
   jumps wins; at the same jumps, a chain without warnings, then the one with the fewest holes.
   The holes show in the route table after the exit (or before it, leaving home), and the route
-  is planned again when your chain changes. Right-click an exit and choose *Plan route* →
-  *From exit* or *To exit* to use a particular one.
+  is planned again when your chain changes. To go through a particular exit, put it next to
+  *Home* in the route box, or right-click it and choose *Plan route* → *From Home via exit* or
+  *To Home via exit*. *From exit* and *To exit* make the exit itself the origin or destination.
 - **Ship rules:** titans and supercarriers can't use wormholes. Exits into high-sec are only
   listed for jump freighters and Black Ops.
 - **Wormholes between k-space systems:** a hole on your Wanderer map that joins two k-space
