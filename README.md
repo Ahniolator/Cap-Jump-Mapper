@@ -9,9 +9,6 @@ exit your chain opens into that your capital can fit through, and plans the jump
 [**Download for Windows**](https://github.com/Ahniolator/Cap-Jump-Mapper/releases/latest) · Free ·
 Nothing to install · Updates itself
 
-> **Pre-release:** Parts marked `Pre-release` are in versions 1.4.0 and 1.4.1, which aren't on the
-> Releases page yet. The download is 1.3.2.
-
 ![The Wanderer panel listing the exits a Rhea can use, with jump range rings drawn from each exit on the map](docs/screenshot.png)
 
 ## What makes it different
@@ -19,16 +16,16 @@ Nothing to install · Updates itself
 - **Your chain, in jump range.** Every k-space exit your chain opens into, checked hole by hole
   against your ship, with a jump range ring drawn from each one. Mass-reduced and end-of-life
   holes are flagged. Your chain is re-read every minute.
-- `Pre-release` **Routes all the way home.** Type *Home* as your destination (or origin) and it picks the
+- **Routes all the way home.** Type *Home* as your destination (or origin) and it picks the
   exit that gets you there in the fewest jumps, then lists the holes from that exit home.
 - **An alert when the right exit opens.** Watch your staging systems and get a Windows
   notification when a new exit opens within a set number of jumps of one, even with the window
   closed to the tray.
-- `Pre-release` **A kill watch for cap moves.** Switch on *Kill watch* on a route through your chain and get
+- **A kill watch for cap moves.** Switch on *Kill watch* on a route through your chain and get
   an alert for every kill on its holes.
-- `Pre-release` **The move, jump by jump.** *Start move* puts the next system on your clipboard and counts
+- **The move, jump by jump.** *Start move* puts the next system on your clipboard and counts
   down each cooldown, with a notification when it ends.
-- `Pre-release` **Contracts priced to your door.** Screenshot EVE's contract search and paste it in. Every ship
+- **Contracts priced to your door.** Screenshot EVE's contract search and paste it in. Every ship
   is ranked by its price plus the fuel to fly it to your destination or home.
 - **Undocks you can trust.** Every stop comes with the best station to dock in, rated safe,
   questionable or kickout.
@@ -50,7 +47,7 @@ any route on Dotlan in one click. Fuel is worked out the same way, so the number
    most. A short tour of the window follows.
 3. **Plan a route.** Type a system in each card of the route box at the top, or paste a Dotlan
    link.
-4. **Connect Wanderer (optional).** See [Wanderer](#wanderer) below. `Pre-release` Then type *Home* in the
+4. **Connect Wanderer (optional).** See [Wanderer](#wanderer) below. Then type *Home* in the
    route box to plan a trip home or out of home.
 
 ## Wanderer
@@ -59,24 +56,24 @@ any route on Dotlan in one click. Fuel is worked out the same way, so the number
 key. Then paste your server, map name and key into ☰ → Settings → Wanderer. The key is stored
 encrypted on your computer.
 
-- `Pre-release` **Exits:** your chain starts from systems with the **Home** status. An exit is listed only if
+- **Exits:** your chain starts from systems with the **Home** status. An exit is listed only if
   every hole on the way is big enough for your ship. Each exit shows how many jumps it is from
   your destination and how many holes it is from home; point at it for the hole size and the
   rest. The exits' jump range shows on the map while the Wanderer tab is open or the route
   uses Home.
-- `Pre-release` **Home in the route box:** use *Home* as the origin or destination. The exit with the fewest
+- **Home in the route box:** use *Home* as the origin or destination. The exit with the fewest
   jumps wins; at the same jumps, a chain without warnings, then the one with the fewest holes.
   The holes show in the route table after the exit (or before it, leaving home), and the route
   is planned again when your chain changes. Right-click an exit and choose *Plan route* →
   *From exit* or *To exit* to use a particular one.
 - **Ship rules:** titans and supercarriers can't use wormholes. Exits into high-sec are only
   listed for jump freighters and Black Ops.
-- `Pre-release` **Wormholes between k-space systems:** a hole on your Wanderer map that joins two k-space
+- **Wormholes between k-space systems:** a hole on your Wanderer map that joins two k-space
   systems shows on the map as a teal arc, if your ship fits through it.
 - **Exit alerts** (☰ → Settings → Alerts & tray): pick the systems to watch, each with its own
   ship, skills and number of jumps. All the exits that open in one refresh come in one
   notification.
-- `Pre-release` **Kill watch:** a route that uses Home has a *Kill watch* switch over its table. You get an
+- **Kill watch:** a route that uses Home has a *Kill watch* switch over its table. You get an
   alert for any kill on the holes between home and the route's exit, or one hole off them. The
   watch follows the route to another exit, and stays on until you switch it off or press
   *Clear* in the Wanderer panel. This uses your Wanderer server's kill data.
@@ -88,7 +85,7 @@ encrypted on your computer.
 2. Click *Scan contracts* at the bottom of the side panel and press Ctrl+V.
 
 Every contract is listed with its price, jumps, fuel cost and total to your destination,
-cheapest first. `Pre-release` If you use Wanderer, switch on *Home* to price the trip home instead, through
+cheapest first. If you use Wanderer, switch on *Home* to price the trip home instead, through
 the exit with the fewest jumps.
 Values the app isn't sure it read correctly are shown in amber; double-click one to correct it.
 *Plan route* loads the selected trip.
@@ -105,18 +102,18 @@ The screenshot is read on your computer and is never saved or sent anywhere.
   ship. The app shows what the link contains before anything changes.
 - **Optimize:** *Fewest jumps* or *Least fuel*. **Midpoints:** *Any midpoint*, *Prefer stations*
   or *Stations only*.
-- `Pre-release` **More options** (the sliders button): the fatigue you already have, and your kickout
+- **More options** (the sliders button): the fatigue you already have, and your kickout
   station and incursion rules.
-- `Pre-release` **Alternative midpoints:** double-click a row in the table to see every other system that
+- **Alternative midpoints:** double-click a row in the table to see every other system that
   works as that jump, and the fuel each one adds or saves.
-- `Pre-release` **Warnings:** a high-sec origin, a kickout dock, risky holes and a route that needs more
+- **Warnings:** a high-sec origin, a kickout dock, risky holes and a route that needs more
   fuel than your fuel bay holds show on one line over the table, with where to refuel. Point
   at the line for the details.
 - Use the buttons over the table to copy the route as text, open it on Dotlan or start a move.
 
 ## Flying the route
 
-`Pre-release` *Start move* (the ▷ button over the table) steps through the route one jump at a time. The next
+*Start move* (the ▷ button over the table) steps through the route one jump at a time. The next
 system is selected, with its stations in the System panel, and its name is copied to your
 clipboard. Press *Jumped* after each jump: its cooldown counts down, and you get a notification
 when it ends if the app isn't in front. The times are the route table's estimates.
@@ -131,14 +128,14 @@ light years, fuel, cooldown and fatigue. The dot before a station is its undock 
 - **Red (Kickout):** undocking leaves you outside docking range.
 
 Click a station to choose a different one, or click a system to see all its stations in the
-System panel. The app remembers your choice. `Pre-release` With nothing selected, the System panel shows your
+System panel. The app remembers your choice. With nothing selected, the System panel shows your
 destination.
 
 ## The map
 
 Scroll to zoom, drag to pan, and hover over a system for its details. Click a system to select
 it: its stations show in the System panel, and every system within jump range is highlighted.
-`Pre-release` *Find system* at the top of the map selects one by name. Incursions show as gold
+*Find system* at the top of the map selects one by name. Incursions show as gold
 clouds, and systems with more than 20 kills in the last hour get a disc that turns from orange
 to red as the kills rise. Live data refreshes every 30 minutes; click the *Live* mark at the top
 right to refresh it now.
@@ -167,7 +164,7 @@ or your characters. Your settings are kept in `%LOCALAPPDATA%\CapitalJumpPlanner
 - **Fuel** includes Jump Fuel Conservation and ship bonuses, rounded per jump as Dotlan does.
   Jump Drive Economizer modules aren't counted.
 - You can jump out of high-sec but not into it, nor into Pochven, Zarzakh or Jove regions.
-- `Pre-release` **Fatigue, cooldown and travel time** are estimates that assume you jump as soon as each cooldown ends.
+- **Fatigue, cooldown and travel time** are estimates that assume you jump as soon as each cooldown ends.
 
 ## Credits
 

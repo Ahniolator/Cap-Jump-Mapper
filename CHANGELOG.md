@@ -6,8 +6,6 @@ version matches `APP_VERSION` in `capjump/__init__.py`. The app shows these note
 
 ## 1.4.1 - 1 December 2026
 
-> **Pre-release:** Not on the Releases page yet.
-
 ### New
 
 - **Move mode:** the ▷ button over the route table steps through the route one jump at a time.
@@ -59,8 +57,6 @@ version matches `APP_VERSION` in `capjump/__init__.py`. The app shows these note
   drop-down arrow.
 
 ## 1.4.0 - 30 November 2026
-
-> **Pre-release:** Not on the Releases page yet.
 
 ### New
 
