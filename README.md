@@ -26,6 +26,8 @@ Nothing to install · Updates itself
   closed to the tray.
 - **A kill watch for cap moves.** Flag an exit before a move and get an alert for every kill on
   the holes leading to it.
+- `Pre-release` **The move, jump by jump.** *Start move* puts the next system on your clipboard and counts
+  down each cooldown, with a notification when it ends.
 - `Pre-release` **Contracts priced to your door.** Screenshot EVE's contract search and paste it in. Every ship
   is ranked by its price plus the fuel to fly it to your destination or home.
 - **Undocks you can trust.** Every stop comes with the best station to dock in, rated safe,
@@ -65,8 +67,8 @@ encrypted on your computer.
 - `Pre-release` **Home in the route box:** use *Home* as the origin or destination. The exit with the fewest
   jumps wins; at the same jumps, a chain without warnings, then the one with the fewest holes.
   The holes show in the route table after the exit (or before it, leaving home), and the route
-  is planned again when your chain changes. Right-click an exit and choose *Plan route from
-  this exit* to use a particular one.
+  is planned again when your chain changes. Right-click an exit and choose *Plan route* →
+  *From exit* or *To exit* to use a particular one.
 - **Ship rules:** titans and supercarriers can't use wormholes. Exits into high-sec are only
   listed for jump freighters and Black Ops.
 - `Pre-release` **Wormholes between k-space systems:** a hole on your Wanderer map that joins two k-space
@@ -102,13 +104,21 @@ The screenshot is read on your computer and is never saved or sent anywhere.
   ship. The app shows what the link contains before anything changes.
 - **Optimize:** *Fewest jumps* or *Least fuel*. **Midpoints:** *Any midpoint*, *Prefer stations*
   or *Stations only*.
-- **More options** (the sliders button): the fatigue you already have, kickout stations and
-  incursions, and a jump range ring.
+- `Pre-release` **More options** (the sliders button): the fatigue you already have, and your kickout
+  station and incursion rules.
 - `Pre-release` **Alternative midpoints:** double-click a row in the table to see every other system that
   works as that jump, and the fuel each one adds or saves.
-- `Pre-release` **Fuel bay:** if the route needs more fuel than your ship's fuel bay holds, the line over
-  the table says where to refuel.
-- Use the buttons over the table to copy the route as text or open it on Dotlan.
+- `Pre-release` **Warnings:** a high-sec origin, a kickout dock, risky holes and a route that needs more
+  fuel than your fuel bay holds show on one line over the table, with where to refuel. Point
+  at the line for the details.
+- Use the buttons over the table to copy the route as text, open it on Dotlan or start a move.
+
+## Flying the route
+
+`Pre-release` *Start move* (the ▷ button over the table) steps through the route one jump at a time. The next
+system is selected, with its stations in the System panel, and its name is copied to your
+clipboard. Press *Jumped* after each jump: its cooldown counts down, and you get a notification
+when it ends if the app isn't in front. The times are the route table's estimates.
 
 ## The route table
 
@@ -125,7 +135,9 @@ destination.
 
 ## The map
 
-Scroll to zoom, drag to pan, and hover over a system for its details. Incursions show as gold
+Scroll to zoom, drag to pan, and hover over a system for its details. Click a system to select
+it: its stations show in the System panel, and every system within jump range is highlighted.
+`Pre-release` *Find system* at the top of the map selects one by name. Incursions show as gold
 clouds, and systems with more than 20 kills in the last hour get a disc that turns from orange
 to red as the kills rise. Live data refreshes every 30 minutes; click the *Live* mark at the top
 right to refresh it now.

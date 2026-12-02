@@ -10,25 +10,39 @@ version matches `APP_VERSION` in `capjump/__init__.py`. The app shows these note
 
 ### New
 
+- **Move mode:** the ▷ button over the route table steps through the route one jump at a time.
+  The next system is selected and its name is copied to your clipboard. Press *Jumped* after
+  each jump: its cooldown counts down, and you get a notification when it ends if the app
+  isn't in front.
+- **Find system:** a search box at the top of the map selects a system by name.
 - **Fuel bay check:** when a route needs more fuel than your ship's fuel bay holds, the summary
-  says where to refuel, or how much more to carry in the cargo hold. The summary also names the
-  isotope your ship burns.
+  says where to refuel; point at it for how much more to carry in the cargo hold. The summary
+  also names the isotope your ship burns.
 - **Wormholes between k-space systems:** a wormhole on your Wanderer map that joins two k-space
   systems shows on the map as a teal arc, if your ship fits through it. Point at either system
   for the hole's type and warnings.
 - **Travel time** is in the route summary. Total light years moved to its tooltip.
+- **Plan route to an exit:** right-click an exit for *Plan route* → *From exit* or *To exit*.
 
 ### Improvements
 
+- **Route warnings** share one line under the totals, a few words each. Point at the line for
+  each one in full.
 - **Wanderer exits:** each exit shows how many holes it is from home. *Size not confirmed* is a
   quiet note and no longer an amber warning, and when Home picks an exit, a chain with only that
-  note ranks ahead of one with a real warning.
+  note ranks ahead of one with a real warning. With Home as the destination, the column of
+  jumps to the destination is left out.
 - **Map:** the exits' jump range shows only while the Wanderer tab is open or the route uses
   Home. The lines at the top left say what each colour is.
+- **Jump range:** the selected system's range always shows with a selection. The *Jump range
+  from* option is gone.
+- **Map labels** no longer cover each other. Where the route is crowded, a midpoint shows only
+  its number, and an exit or trade hub only its marker.
+- **Route table:** a narrow window drops the Region column before the table scrolls sideways.
 - **System panel:** with nothing selected, it shows your destination. *Dock here* shows only
   when you select a different station.
 - **Contract scanner:** 9 columns, down from 14. Region, light years, fuel units and issuer
-  are in tooltips, and the exit shows with its jumps.
+  are in tooltips, and the exit shows with its jumps. Headers line up with their columns.
 - **Alternative midpoints:** 7 columns, down from 12. The dot before a station is its undock
   rating, and *Fuel* shows what each midpoint adds or saves against the current one.
 - **One name per thing:** *Station*, *Waypoint*, *Ship*, *API key* and *Undock rating*
@@ -38,6 +52,8 @@ version matches `APP_VERSION` in `capjump/__init__.py`. The app shows these note
 
 - **Alerts & tray:** the *JDC* drop-down of a watched system showed no value.
 - Double-clicking the first or last row of the route table no longer opens a message.
+- A station name too long for the route table ends in "…" and no longer runs up to its
+  drop-down arrow.
 
 ## 1.4.0 - 30 November 2026
 
