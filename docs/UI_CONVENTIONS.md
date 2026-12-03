@@ -51,6 +51,9 @@ One name per thing, in every label, tooltip and message:
 
 ## What to show
 
+- What the app read from a picture is shown as that picture would look (the Wanderer
+  screenshot dialog), not as a table: a mistake is seen at once, and corrected where it is.
+
 - What is on screen is what a decision hangs on; what is only interesting goes in the tooltip.
   The route summary shows jumps, fuel, travel time and fatigue, and leaves light years to the
   tooltip. An exit row shows its jumps to the destination and its holes from home, not how
@@ -162,6 +165,9 @@ One name per thing, in every label, tooltip and message:
   `theme.map_sec_color()`.
 - The map is a dark canvas in every theme: Inside the map use the `theme.MAP_*` colours, and
   elsewhere never them.
+- A chain read from a screenshot is drawn in Wanderer's own colours
+  (`wanderer_shot.DEFAULT`, in `chain_view.py`), in every theme: it stands beside a picture
+  of Wanderer and has to look like it. What needs a look there is outlined in amber.
 - Anything that writes a colour into a widget once (rich text, item colours, cached images)
   is refreshed in `MainWindow.apply_theme`. A new one is added there, and the switch is
   checked against a fresh start in that theme: `.build-tmp/shots/shoot_themes.py <out dir>`

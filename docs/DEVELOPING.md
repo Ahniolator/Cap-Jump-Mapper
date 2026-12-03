@@ -85,8 +85,11 @@ To rebuild the bundled data: `.venv\Scripts\python.exe -m capjump.sde_builder` (
 
 A pilot without the map's API key can paste a screenshot of the Wanderer map (the link in
 the Wanderer panel, `ui/shot_dialog.py`). `wanderer_shot.read()` turns the picture into the
-chain the API would have given (`to_map()` returns a `wanderer.WandererMap`), and the dialog
-lists it to check before it is used.
+chain the API would have given (`to_map()` returns a `wanderer.WandererMap`). Before it is
+used, the dialog shows it drawn the way Wanderer draws its map (`ui/chain_view.py`), boxes
+where they are in the screenshot, with the screenshot itself one click away in the same
+place: it is checked by looking from one to the other, and corrected by clicking on a system
+or a line.
 
 How it reads, after Wanderer's own source (SolarSystemNode, SolarSystemEdge,
 `utils.getEdgeParams`, the theme files):
