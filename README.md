@@ -9,6 +9,9 @@ exit your chain opens into that your capital can fit through, and plans the jump
 [**Download for Windows**](https://github.com/Ahniolator/Cap-Jump-Mapper/releases/latest) · Free ·
 Nothing to install · Updates itself
 
+> **Pre-release:** Parts marked `Pre-release` are in version 1.5.0, which isn't on the
+> Releases page yet. The download is 1.4.2.
+
 ![The Wanderer panel listing the exits a Rhea can use, with jump range rings drawn from each exit on the map](docs/screenshot.png)
 
 ## What makes it different
@@ -56,6 +59,11 @@ any route on Dotlan in one click. Fuel is worked out the same way, so the number
 key. Then paste your server, map name and key into ☰ → Settings → Wanderer. The key is stored
 encrypted on your computer.
 
+- `Pre-release` **No API key?** Copy a screenshot of your Wanderer map and press *Read a screenshot* in the
+  Wanderer panel. The chain shows as it was read, drawn like your map, with what needs a look
+  in amber: click a system or a line to correct it, right-click the home system if no Home was
+  found, then press *Use chain*. The chain is as old as its screenshot, so read another before
+  a move. Kill watch needs the API key.
 - **Exits:** your chain starts from systems with the **Home** status. An exit is listed only if
   every hole on the way is big enough for your ship. Each exit shows how many jumps it is from
   your destination and how many holes it is from home; point at it for the hole size and the

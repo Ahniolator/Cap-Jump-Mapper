@@ -4,6 +4,23 @@ One section per released version, newest first. The heading is `## <version> - <
 version matches `APP_VERSION` in `capjump/__init__.py`. The app shows these notes under
 ☰ → Help → What's new, and `tools/make_release.py` copies a section into the GitHub release.
 
+## 1.5.0 - 3 December 2026
+
+> **Pre-release:** Not on the Releases page yet.
+
+### New
+
+- **Wanderer without an API key:** copy a screenshot of your Wanderer map and press
+  *Read a screenshot* in the Wanderer panel. The app reads the systems, the holes and each
+  hole's size, mass and time left, in every Wanderer theme. Your exits, *Home* in the route
+  box and wormholes between k-space systems then work as they do with a key.
+- **Check what was read:** the chain is shown drawn the way Wanderer draws it, with your
+  screenshot in the same place behind a switch. What needs a look is outlined in amber. Click
+  a system to type its name, click a line to change its size, mass or time left, and
+  right-click a system to set Home, its status or a line that was missed.
+- **How old it is:** the Wanderer panel says when the screenshot was read, in amber after an
+  hour. *Read another* replaces the chain. Kill watch needs the map's API key.
+
 ## 1.4.2 - 1 December 2026
 
 ### New
