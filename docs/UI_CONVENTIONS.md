@@ -46,6 +46,8 @@ One name per thing, in every label, tooltip and message:
 - **Exit** for a k-space system the chain opens into, and for leaving the app.
 - **Move** for flying the route: *Start move*, *Jumped*, *End move*.
 - **Kill watch** for the alerts on kills along a route's holes. Not "cap move".
+- **Hole** for a wormhole connection on the chain; **chain** for the map's systems and holes
+  together. A chain comes from the API or from a **screenshot**.
 
 ## What to show
 

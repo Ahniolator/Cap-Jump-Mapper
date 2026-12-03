@@ -71,6 +71,7 @@ never checks by itself.
 | Incursions, kills and jumps in the last hour, sovereignty | CCP [ESI](https://esi.evetech.net/) public endpoints, at most once every 15 minutes |
 | Killmails for the kill watch | The user's Wanderer server (`/api/map/systems-kills`), only while a kill watch is on |
 | Contracts | Windows.Media.Ocr, then PaddleOCR's English text-line model ([RapidOCR](https://github.com/RapidAI/RapidOCR)'s ONNX conversion, Apache-2.0) run by [ONNX Runtime](https://github.com/microsoft/onnxruntime) (MIT). Licences in `capjump/data/THIRD_PARTY_NOTICES.txt` |
+| A Wanderer chain from a screenshot | The picture itself, read in the app (`capjump/wanderer_shot.py`) with the same text-line model. No request is made |
 
 Dotlan has no public API, so the app links to Dotlan rather than scraping it.
 
@@ -79,6 +80,40 @@ CCP's Developer License Agreement (section 7.1) requires its copyright notice in
 
 To rebuild the bundled data: `.venv\Scripts\python.exe -m capjump.sde_builder` (the same as
 ☰ → File → Update static data).
+
+## Wanderer screenshots
+
+A pilot without the map's API key can paste a screenshot of the Wanderer map (the link in
+the Wanderer panel, `ui/shot_dialog.py`). `wanderer_shot.read()` turns the picture into the
+chain the API would have given (`to_map()` returns a `wanderer.WandererMap`), and the dialog
+lists it to check before it is used.
+
+How it reads, after Wanderer's own source (SolarSystemNode, SolarSystemEdge,
+`utils.getEdgeParams`, the theme files):
+
+- **Boxes** are found by their shape and common size, whatever their fill. The map's
+  background is the common colour the most boxes stand on.
+- **Names** are the first text line of a box, matched to a system that exists; the class or
+  security before the name is a check. Where the map shows a temporary name there, the
+  system's own name is the second line. A system whose name is nowhere on the picture keeps
+  its place in the chain under a stand-in ID (`wanderer.stand_in`): it can't be an exit.
+- **Holes:** for every pair of boxes, the curve Wanderer would draw between them is worked out
+  and looked for, so crossing lines can't be confused. The outer line's colour is the time
+  left, the core's the mass, the badge at the middle the size. No badge is "large",
+  Wanderer's default: `wanderer.hole_limit` then goes by the two systems' classes.
+- Not on a picture, so not read: a hole's type, a 4.5-hour lifetime, a frigate hole's mass,
+  and where a line runs on behind another box.
+
+Testing it needs no real map:
+
+- `tools/fake_wanderer.py <out dir> [count]` draws placeholder maps from chains in the form
+  the map API gives them, in every Wanderer theme and setting, each with a JSON of that API
+  output. `--api <file>` draws a saved API output. It needs `tools/fonts` and
+  `tools/wanderer_assets` (CCP's Shentox, Arial, Oxygen; Wanderer's static data and box
+  pictures): not in git, see the notes at the top of the file.
+- `tools/score_wanderer_reader.py <dir> [-v]` reads every picture and compares the chain with
+  its API output, fact by fact.
+- `tests/test_wanderer_shot.py` does the same on five small pictures in `tests/wanderer_maps`.
 
 ## Mechanics
 
