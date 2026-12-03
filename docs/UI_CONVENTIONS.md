@@ -137,6 +137,10 @@ One name per thing, in every label, tooltip and message:
   bottom right. The search box only selects: It changes nothing on the route.
 - A mode that lasts (a move in progress) gets its own row under the route's totals, with
   its buttons, and hides the button that started it.
+- Work the user has to wait seconds for (reading a Wanderer screenshot) runs on its own
+  thread under a small pop-up that locks its window: a `widgets.ProgressRing` with the
+  percentage done, the time left once it can be told ("About 6 s left"), and *Cancel*, which
+  leaves everything as it was before. The pop-up isn't shown for work that is over at once.
 - What belongs to the route is switched on the route: *Kill watch* is a switch beside the
   route's buttons, there only while the route goes through the chain.
 - There is no status bar. `statusBar().showMessage()` still works: the message shows for its

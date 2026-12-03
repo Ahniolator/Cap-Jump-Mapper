@@ -107,6 +107,19 @@ How it reads, after Wanderer's own source (SolarSystemNode, SolarSystemEdge,
 - Not on a picture, so not read: a hole's type, a 4.5-hour lifetime, a frigate hole's mass,
   and where a line runs on behind another box.
 
+Reading takes from under a second to over ten (most of it finding the boxes, by the
+picture's size), so the dialog reads on its own thread (`shot_dialog.Reading`) under a
+pop-up that locks it (`ReadingPopup`):
+
+- `read()` takes a `step(share)` that it calls after every stretch of work with the share
+  done, 0..1 and never going back. The share is the work done over the work expected, each
+  part weighed by what it costs (the `COST_*` values, measured in seconds): within a few
+  percent of the time gone on a long reading.
+- The pop-up shows that share as a ring, and the time left at the pace of the steps so far.
+  It can't be seen for its first 0.3 s, so a quick reading shows none.
+- *Cancel* (or Esc, or closing the dialog) makes `step` raise `Cancelled`: the reading stops
+  at its next step, at most about a second later, and the dialog shows what it showed before.
+
 Testing it needs no real map:
 
 - `tools/fake_wanderer.py <out dir> [count]` draws placeholder maps from chains in the form
