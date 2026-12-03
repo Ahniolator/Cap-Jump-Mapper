@@ -141,6 +141,8 @@ One name per thing, in every label, tooltip and message:
   thread under a small pop-up that locks its window: a `widgets.ProgressRing` with the
   percentage done, the time left once it can be told ("About 6 s left"), and *Cancel*, which
   leaves everything as it was before. The pop-up isn't shown for work that is over at once.
+  A line of EVE humour under the ring may change while it waits: one line, a capital first
+  and "..." last, on screen at least 3 seconds, and never one that changes the pop-up's size.
 - What belongs to the route is switched on the route: *Kill watch* is a switch beside the
   route's buttons, there only while the route goes through the chain.
 - There is no status bar. `statusBar().showMessage()` still works: the message shows for its

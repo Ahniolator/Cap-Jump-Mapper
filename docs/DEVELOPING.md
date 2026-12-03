@@ -117,6 +117,8 @@ pop-up that locks it (`ReadingPopup`):
   percent of the time gone on a long reading.
 - The pop-up shows that share as a ring, and the time left at the pace of the steps so far.
   It can't be seen for its first 0.3 s, so a quick reading shows none.
+- Between the two is a line to read while waiting (`shot_dialog.WAITING`), another every
+  3.5 s, each once before any comes again. A new line has to fit the pop-up's width test.
 - *Cancel* (or Esc, or closing the dialog) makes `step` raise `Cancelled`: the reading stops
   at its next step, at most about a second later, and the dialog shows what it showed before.
 
