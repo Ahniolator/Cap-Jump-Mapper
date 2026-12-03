@@ -18,6 +18,8 @@ version matches `APP_VERSION` in `capjump/__init__.py`. The app shows these note
   screenshot in the same place behind a switch. What needs a look is outlined in amber. Click
   a system to type its name, click a line to change its size, mass or time left, and
   right-click a system to set Home, its status or a line that was missed.
+- **While it reads:** a large screenshot takes a few seconds. A pop-up shows how far the
+  reading is and the time left. *Cancel* stops it and keeps the chain you had.
 - **How old it is:** the Wanderer panel says when the screenshot was read, in amber after an
   hour. *Read another* replaces the chain. Kill watch needs the map's API key.
 
