@@ -4,6 +4,23 @@ One section per released version, newest first. The heading is `## <version> - <
 version matches `APP_VERSION` in `capjump/__init__.py`. The app shows these notes under
 ☰ → Help → What's new, and `tools/make_release.py` copies a section into the GitHub release.
 
+## 1.5.1 - 4 December 2026
+
+> **Pre-release:** Not on the Releases page yet.
+
+### Improvements
+
+- **Typing a system:** the route box, the search box over the map, the other system fields
+  and the name on the *As read* screen show ✓ and ✕ while you type. ✓ takes the system (the
+  first match for part of a name), and so does Enter in the route box. ✕ puts back what was
+  there, and so does Esc.
+- **Reading a screenshot:** names come out right at more zoom levels. At some, the second
+  line sat higher in its box than the app looked for it, and a digit of the J-code was
+  misread.
+- **Shattered systems:** on the *As read* screen a shattered system has Wanderer's purple
+  mark over its box. The Wanderer exits and the holes on a route call it a shattered C5 (or
+  whichever class it is).
+
 ## 1.5.0 - 3 December 2026
 
 ### New

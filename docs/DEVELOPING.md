@@ -103,6 +103,13 @@ How it reads, after Wanderer's own source (SolarSystemNode, SolarSystemEdge,
   security before the name is a check. Where the map shows a temporary name there, the
   system's own name is the second line. A system whose name is nowhere on the picture keeps
   its place in the chain under a stand-in ID (`wanderer.stand_in`): it can't be an exit.
+  Each line is cut from its share of the box's height (`HEAD`, `SECOND`), but at some
+  zooms the browser puts the second line a few pixels higher. For a system that is still
+  not named, the second line is read again with its text followed over the top of its
+  strip (`_line(grow=True)`). Only then: the text model reads a line that fits its strip
+  best from the cut it was made with, and a taller one can misread it ("Kadllina").
+- **Shattered systems** aren't read from Wanderer's purple mark over the box: they, and
+  only they, have a J0 name (`wanderer.shattered`). The chain view draws the mark.
 - **Pochven, Thera and the Drifter systems** have a letter (P, T, D) where another system
   has its class or security, and a Pochven system its constellation (`wanderer.KRAIS`)
   where another has its region. Pochven is a class of its own (`wanderer.POCHVEN_CLASS`):

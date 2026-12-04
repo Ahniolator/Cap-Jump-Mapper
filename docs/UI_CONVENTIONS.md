@@ -28,6 +28,11 @@ changing anything the user sees.
 - A status is one line, led by a dot in its colour (green, amber, red, or muted when off). Its
   explanation goes in the tooltip.
 - Placeholders are short and capitalized: "Waypoint", "System", "Ship", "Find system".
+- A field where a system's name is typed shows ✓ and ✕ at its end while it is typed in
+  (`widgets.EditButtons`, in every `SystemEdit` and the *As read* name field): ✓ takes the
+  name, or the first listed match for part of one, as Enter does; ✕ and Esc put back what
+  was there. A click on either works with the list of matches open. Qt's clear button shows
+  only while the field isn't typed in: one ✕ at a time.
 - A link in a line of text (*Change*, *Clear*, *Set up in Settings*) is `theme.ACCENT_2`
   without an underline.
 - Menu paths are written from the button: "☰ → Help → About".
