@@ -6,8 +6,6 @@ version matches `APP_VERSION` in `capjump/__init__.py`. The app shows these note
 
 ## 1.5.0 - 3 December 2026
 
-> **Pre-release:** Not on the Releases page yet.
-
 ### New
 
 - **Wanderer without an API key:** copy a screenshot of your Wanderer map and press
