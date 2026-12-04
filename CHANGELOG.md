@@ -17,6 +17,9 @@ version matches `APP_VERSION` in `capjump/__init__.py`. The app shows these note
 - **Reading a screenshot:** names come out right at more zoom levels. At some, the second
   line sat higher in its box than the app looked for it, and a digit of the J-code was
   misread.
+- **As read screen closer to Wanderer:** each wormhole system shows its statics and the
+  square of its effect, and the map and boxes are drawn in your screenshot's own colours.
+  Point at a system for its statics' hole types and its effect by name.
 - **Shattered systems:** on the *As read* screen a shattered system has Wanderer's purple
   mark over its box. The Wanderer exits and the holes on a route call it a shattered C5 (or
   whichever class it is).

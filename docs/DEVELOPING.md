@@ -73,6 +73,7 @@ never checks by itself.
 | Contracts | Windows.Media.Ocr, then PaddleOCR's English text-line model ([RapidOCR](https://github.com/RapidAI/RapidOCR)'s ONNX conversion, Apache-2.0) run by [ONNX Runtime](https://github.com/microsoft/onnxruntime) (MIT). Licences in `capjump/data/THIRD_PARTY_NOTICES.txt` |
 | A Wanderer chain from a screenshot | The picture itself, read in the app (`capjump/wanderer_shot.py`) with the same text-line model. No request is made |
 | The pictures behind system boxes in that chain | [Wanderer](https://github.com/wanderer-industries/wanderer) (MIT): the four empires' from its source, Pochven's from its asset site, which states no licence. Packed by `tools/pack_wanderer_art.py` into `capjump/data/wanderer_art`. Credited in About and `THIRD_PARTY_NOTICES.txt` |
+| The statics and effects in that chain's boxes | Wanderer's data (`priv/repo/data/wormholeSystems.json` and `wormholes.json`, MIT): each J-system's static hole types and effect, and where each of those types leads. Packed by `tools/pack_wanderer_statics.py` into `capjump/data/wanderer_statics.json`. Credited with the pictures |
 
 Dotlan has no public API, so the app links to Dotlan rather than scraping it.
 
@@ -123,6 +124,10 @@ How it reads, after Wanderer's own source (SolarSystemNode, SolarSystemEdge,
 - **Pictures:** Wanderer can show a picture behind the systems of the empires and of Pochven
   (a pilot's setting). `Shot.art` says whether the screenshot has them, and the chain view
   then draws them too (`wanderer_art`: which region gets which, and how it lies in a box).
+- **Drawn, not read:** a wormhole system's statics and effect (`wanderer_art.statics`,
+  `effect`) come from its name, as they do in Wanderer. The chain view draws them where
+  Wanderer does, and in the screenshot's own palette, map colour and box fill
+  (`Shot.theme`, `background`, `fill`).
 - **Holes:** for every pair of boxes, the curve Wanderer would draw between them is worked out
   and looked for, so crossing lines can't be confused. The outer line's colour is the time
   left, the core's the mass, the badge at the middle the size. No badge is "large",
