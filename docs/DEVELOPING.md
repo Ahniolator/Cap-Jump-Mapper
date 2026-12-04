@@ -72,6 +72,7 @@ never checks by itself.
 | Killmails for the kill watch | The user's Wanderer server (`/api/map/systems-kills`), only while a kill watch is on |
 | Contracts | Windows.Media.Ocr, then PaddleOCR's English text-line model ([RapidOCR](https://github.com/RapidAI/RapidOCR)'s ONNX conversion, Apache-2.0) run by [ONNX Runtime](https://github.com/microsoft/onnxruntime) (MIT). Licences in `capjump/data/THIRD_PARTY_NOTICES.txt` |
 | A Wanderer chain from a screenshot | The picture itself, read in the app (`capjump/wanderer_shot.py`) with the same text-line model. No request is made |
+| The pictures behind system boxes in that chain | [Wanderer](https://github.com/wanderer-industries/wanderer) (MIT): the four empires' from its source, Pochven's from its asset site, which states no licence. Packed by `tools/pack_wanderer_art.py` into `capjump/data/wanderer_art`. Credited in About and `THIRD_PARTY_NOTICES.txt` |
 
 Dotlan has no public API, so the app links to Dotlan rather than scraping it.
 
@@ -95,11 +96,26 @@ How it reads, after Wanderer's own source (SolarSystemNode, SolarSystemEdge,
 `utils.getEdgeParams`, the theme files):
 
 - **Boxes** are found by their shape and common size, whatever their fill. The map's
-  background is the common colour the most boxes stand on.
+  background is the common colour the most boxes stand on. A box as dark as the map (the
+  picture behind a Pochven system is all but black) is found by its border alone
+  (`_frames`), once the other boxes have given the size.
 - **Names** are the first text line of a box, matched to a system that exists; the class or
   security before the name is a check. Where the map shows a temporary name there, the
   system's own name is the second line. A system whose name is nowhere on the picture keeps
   its place in the chain under a stand-in ID (`wanderer.stand_in`): it can't be an exit.
+- **Pochven, Thera and the Drifter systems** have a letter (P, T, D) where another system
+  has its class or security, and a Pochven system its constellation (`wanderer.KRAIS`)
+  where another has its region. Pochven is a class of its own (`wanderer.POCHVEN_CLASS`):
+  no hole there takes a capital, so `hole_limit` doesn't count it as null-sec.
+- **Status** is the tint of the box. Behind a k-space system there can be a picture: what
+  is uneven there is no tint, nor is a smoother part whose colour fits no tint well
+  (`SMOOTH_ROUGH`, `SMOOTH_FIT`, set from the made-up pictures). Wanderer lays the picture
+  over the tint, and Pochven's is all but black: a Pochven system with a status may come
+  back without one. (`tools/fake_wanderer.py` draws the tint over the picture, so its
+  pictures don't show this.)
+- **Pictures:** Wanderer can show a picture behind the systems of the empires and of Pochven
+  (a pilot's setting). `Shot.art` says whether the screenshot has them, and the chain view
+  then draws them too (`wanderer_art`: which region gets which, and how it lies in a box).
 - **Holes:** for every pair of boxes, the curve Wanderer would draw between them is worked out
   and looked for, so crossing lines can't be confused. The outer line's colour is the time
   left, the core's the mass, the badge at the middle the size. No badge is "large",
@@ -128,10 +144,11 @@ Testing it needs no real map:
   the map API gives them, in every Wanderer theme and setting, each with a JSON of that API
   output. `--api <file>` draws a saved API output. It needs `tools/fonts` and
   `tools/wanderer_assets` (CCP's Shentox, Arial, Oxygen; Wanderer's static data and box
-  pictures): not in git, see the notes at the top of the file.
+  pictures): not in git, see the notes at the top of the file. Of these only the box
+  pictures are in the app, as its own smaller copies.
 - `tools/score_wanderer_reader.py <dir> [-v]` reads every picture and compares the chain with
   its API output, fact by fact.
-- `tests/test_wanderer_shot.py` does the same on five small pictures in `tests/wanderer_maps`.
+- `tests/test_wanderer_shot.py` does the same on six small pictures in `tests/wanderer_maps`.
 
 ## Mechanics
 

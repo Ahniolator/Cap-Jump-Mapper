@@ -12,16 +12,23 @@ version matches `APP_VERSION` in `capjump/__init__.py`. The app shows these note
 
 - **Wanderer without an API key:** copy a screenshot of your Wanderer map and press
   *Read a screenshot* in the Wanderer panel. The app reads the systems, the holes and each
-  hole's size, mass and time left, in every Wanderer theme. Your exits, *Home* in the route
-  box and wormholes between k-space systems then work as they do with a key.
-- **Check what was read:** the chain is shown drawn the way Wanderer draws it, with your
-  screenshot in the same place behind a switch. What needs a look is outlined in amber. Click
-  a system to type its name, click a line to change its size, mass or time left, and
-  right-click a system to set Home, its status or a line that was missed.
+  hole's size, mass and time left, in every Wanderer theme, Pochven systems included. Your
+  exits, *Home* in the route box and wormholes between k-space systems then work as they do
+  with a key.
+- **Check what was read:** the chain is shown drawn the way Wanderer draws it, box
+  backgrounds included, with your screenshot in the same place behind a switch. What needs
+  a look is outlined in amber. Click a system to type its name, click a line to change its
+  size, mass or time left, and right-click a system to set Home, its status or a line that
+  was missed.
 - **While it reads:** a large screenshot takes a few seconds. A pop-up shows how far the
   reading is and the time left. *Cancel* stops it and keeps the chain you had.
 - **How old it is:** the Wanderer panel says when the screenshot was read, in amber after an
   hour. *Read another* replaces the chain. Kill watch needs the map's API key.
+
+### Improvements
+
+- **Pochven:** a hole into or out of Pochven with no size set is a large hole. It was taken
+  for a capital hole when the other end was a C5 or C6.
 
 ## 1.4.2 - 1 December 2026
 

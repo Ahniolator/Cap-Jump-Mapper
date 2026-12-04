@@ -173,7 +173,9 @@ One name per thing, in every label, tooltip and message:
   elsewhere never them.
 - A chain read from a screenshot is drawn in Wanderer's own colours
   (`wanderer_shot.DEFAULT`, in `chain_view.py`), in every theme: it stands beside a picture
-  of Wanderer and has to look like it. What needs a look there is outlined in amber.
+  of Wanderer and has to look like it. What needs a look there is outlined in amber. The
+  pictures Wanderer puts behind an empire's systems and Pochven's are drawn too
+  (`wanderer_art`), where the screenshot has them.
 - Anything that writes a colour into a widget once (rich text, item colours, cached images)
   is refreshed in `MainWindow.apply_theme`. A new one is added there, and the switch is
   checked against a fresh start in that theme: `.build-tmp/shots/shoot_themes.py <out dir>`
