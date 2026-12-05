@@ -6,8 +6,6 @@ version matches `APP_VERSION` in `capjump/__init__.py`. The app shows these note
 
 ## 1.5.1 - 4 December 2026
 
-> **Pre-release:** Not on the Releases page yet.
-
 ### Improvements
 
 - **Typing a system:** the route box, the search box over the map, the other system fields
