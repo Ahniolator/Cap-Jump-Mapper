@@ -4,6 +4,17 @@ One section per released version, newest first. The heading is `## <version> - <
 version matches `APP_VERSION` in `capjump/__init__.py`. The app shows these notes under
 ☰ → Help → What's new, and `tools/make_release.py` copies a section into the GitHub release.
 
+## 1.5.2 - 6 December 2026
+
+> **Pre-release:** Not on the Releases page yet.
+
+### Improvements
+
+- **A screenshot with the API set up:** the scan button beside *Exits* in the Wanderer panel
+  reads a screenshot even when the map's API key is set up. Its chain is used in place of the
+  API's until you press *Use the API* on the status line, so there's no need to clear the
+  Wanderer settings first. Kill watch pauses while it is in use.
+
 ## 1.5.1 - 4 December 2026
 
 ### Improvements

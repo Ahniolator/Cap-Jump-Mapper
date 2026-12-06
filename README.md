@@ -9,6 +9,9 @@ exit your chain opens into that your capital can fit through, and plans the jump
 [**Download for Windows**](https://github.com/Ahniolator/Cap-Jump-Mapper/releases/latest) · Free ·
 Nothing to install · Updates itself
 
+> **Pre-release:** Parts marked `New in 1.5.2` or `Changed in 1.5.2` are in a version that
+> isn't on the Releases page yet. The download is 1.5.1.
+
 ![The Wanderer panel listing the exits a Rhea can use, with jump range rings drawn from each exit on the map](docs/screenshot.png)
 
 ## What makes it different
@@ -61,6 +64,9 @@ encrypted on your computer.
   in amber: click a system or a line to correct it, right-click the home system if no Home was
   found, then press *Use chain*. The chain is as old as its screenshot, so read another before
   a move. Kill watch needs the API key.
+- `New in 1.5.2` **A screenshot with the API set up:** press the scan button beside *Exits* to use a
+  screenshot's chain in place of the API's, for a chain the API doesn't have yet. *Use the API*
+  goes back.
 - **Exits:** your chain starts from systems with the **Home** status. An exit is listed only if
   every hole on the way is big enough for your ship. Each exit shows how many jumps it is from
   your destination and how many holes it is from home; point at it for the hole size and the
