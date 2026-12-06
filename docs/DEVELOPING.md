@@ -93,10 +93,11 @@ where they are in the screenshot, with the screenshot itself one click away in t
 place: it is checked by looking from one to the other, and corrected by clicking on a system
 or a line.
 
-With the API set up, the panel's scan button (`WandererPanel.btn_shot`) reads one too. Its
-chain then stands in for the API's: `_w_schedule`, `_w_fetch` and `_w_done` leave it alone
-while `_w_shot_at` is set, and the status line's *Use the API* (`_w_use_api`) clears it and
-reads the API again. Changing the connection in Settings clears it as well.
+With the API set up, the panel's API/Screenshot toggle (`WandererPanel.source`, set by
+`_w_update_status` from `_w_shot_at`) reads one too. Its chain then stands in for the API's:
+`_w_schedule`, `_w_fetch` and `_w_done` leave it alone while `_w_shot_at` is set, and *API*
+(`_w_use_api`) clears it and reads the API again. A cancelled screenshot puts the toggle back.
+Changing the connection in Settings clears it as well.
 
 How it reads, after Wanderer's own source (SolarSystemNode, SolarSystemEdge,
 `utils.getEdgeParams`, the theme files):

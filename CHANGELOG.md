@@ -10,10 +10,10 @@ version matches `APP_VERSION` in `capjump/__init__.py`. The app shows these note
 
 ### Improvements
 
-- **A screenshot with the API set up:** the scan button beside *Exits* in the Wanderer panel
-  reads a screenshot even when the map's API key is set up. Its chain is used in place of the
-  API's until you press *Use the API* on the status line, so there's no need to clear the
-  Wanderer settings first. Kill watch pauses while it is in use.
+- **API or screenshot:** with the map's API key set up, an *API* | *Screenshot* toggle at the
+  top of the Wanderer panel shows which chain is used and switches between them. *Screenshot*
+  reads one in place of the API's, so there's no need to clear the Wanderer settings first;
+  *API* goes back. Kill watch pauses while a screenshot is in use.
 
 ## 1.5.1 - 4 December 2026
 
