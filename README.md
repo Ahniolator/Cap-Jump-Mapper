@@ -64,7 +64,7 @@ encrypted on your computer.
   in amber: click a system or a line to correct it, right-click the home system if no Home was
   found, then press *Use chain*. The chain is as old as its screenshot, so read another before
   a move. Kill watch needs the API key.
-- `New in 1.5.2` **A screenshot with the API set up:** with the API key set up, the *API* | *Screenshot* toggle at the top of
+- `New in 1.5.2` **API or screenshot:** with the API key set up, the *API* | *Screenshot* toggle at the top of
   the Wanderer panel shows which chain is used. *Screenshot* reads one in place of the API's,
   for a chain the API doesn't have yet; *API* goes back.
 - **Exits:** your chain starts from systems with the **Home** status. An exit is listed only if
