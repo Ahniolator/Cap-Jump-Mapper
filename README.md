@@ -9,9 +9,6 @@ exit your chain opens into that your capital can fit through, and plans the jump
 [**Download for Windows**](https://github.com/Ahniolator/Cap-Jump-Mapper/releases/latest) · Free ·
 Nothing to install · Updates itself
 
-> **Pre-release:** Parts marked `New in 1.5.2` or `Changed in 1.5.2` are in a version that
-> isn't on the Releases page yet. The download is 1.5.1.
-
 ![The Wanderer panel listing the exits a Rhea can use, with jump range rings drawn from each exit on the map](docs/screenshot.png)
 
 ## What makes it different
@@ -64,7 +61,7 @@ encrypted on your computer.
   in amber: click a system or a line to correct it, right-click the home system if no Home was
   found, then press *Use chain*. The chain is as old as its screenshot, so read another before
   a move. Kill watch needs the API key.
-- `New in 1.5.2` **API or screenshot:** with the API key set up, the *API* | *Screenshot* toggle at the top of
+- **API or screenshot:** with the API key set up, the *API* | *Screenshot* toggle at the top of
   the Wanderer panel shows which chain is used. *Screenshot* reads one in place of the API's,
   for a chain the API doesn't have yet; *API* goes back.
 - **Exits:** your chain starts from systems with the **Home** status. An exit is listed only if
@@ -72,7 +69,7 @@ encrypted on your computer.
   your destination and how many holes it is from home; point at it for the hole size and the
   rest. The exits' jump range shows on the map while the Wanderer tab is open or the route
   uses Home.
-- `Changed in 1.5.2` **Home in the route box:** use *Home* as the origin or destination. The exit with the fewest
+- **Home in the route box:** use *Home* as the origin or destination. The exit with the fewest
   jumps wins; at the same jumps, a chain without warnings, then the one with the fewest holes.
   The holes show in the route table after the exit (or before it, leaving home), and the route
   is planned again when your chain changes. To go through a particular exit, put it next to
@@ -83,7 +80,7 @@ encrypted on your computer.
   listed for jump freighters and Black Ops.
 - **Wormholes between k-space systems:** a hole on your Wanderer map that joins two k-space
   systems shows on the map as a teal arc, if your ship fits through it.
-- `Changed in 1.5.2` **Exit alerts:** right-click a system on the map and choose *Watch for exits* to be told
+- **Exit alerts:** right-click a system on the map and choose *Watch for exits* to be told
   when an exit opens within 2 jumps of it for the ship and skills in use. ☰ → Settings →
   Alerts & tray lists the watched systems, each with its own ship, skills and number of jumps.
   All the exits that open in one refresh come in one notification.
@@ -98,7 +95,7 @@ encrypted on your computer.
    The column headers must be in it, and the client must be in English.
 2. Click *Scan contracts* at the bottom of the side panel and press Ctrl+V.
 
-`Changed in 1.5.2` Every contract is listed with its price, the cynos to your destination, fuel cost and total,
+Every contract is listed with its price, the cynos to your destination, fuel cost and total,
 cheapest first. If you use Wanderer, switch on *Home* to price the trip home instead, through
 the exit with the fewest cynos, which is then named in the *Exit* column.
 Values the app isn't sure it read correctly are shown in amber; double-click one to correct it.
@@ -108,7 +105,7 @@ The screenshot is read on your computer and is never saved or sent anywhere.
 
 ## Planning a route
 
-- `Changed in 1.5.2` **Route box:** type the origin and press Enter, and the destination is next: no mouse in
+- **Route box:** type the origin and press Enter, and the destination is next: no mouse in
   between. Enter or Tab takes the first match for part of a name. A click on a card selects its
   name, so typing replaces it. *+ Waypoint* adds a new destination, as in EVE, and the old
   destination becomes a waypoint. Drag a card to reorder it, right-click it to remove it, and
@@ -119,7 +116,7 @@ The screenshot is read on your computer and is never saved or sent anywhere.
   ship. The app shows what the link contains before anything changes.
 - **Optimize:** *Fewest jumps* or *Least fuel*. **Midpoints:** *Any midpoint*, *Prefer stations*
   or *Stations only*.
-- `Changed in 1.5.2` **More options** (the sliders button): the fatigue you already have, whether kickout
+- **More options** (the sliders button): the fatigue you already have, whether kickout
   stations are used, and whether routes keep out of incursions.
 - **Alternative midpoints:** double-click a row in the table to see every other system that
   works as that jump, and the fuel each one adds or saves.
@@ -159,7 +156,7 @@ right to refresh it now.
 
 ## Settings
 
-`Changed in 1.5.2` ☰ → Settings holds your pilots and their jump skills, seven light and dark themes, a
+☰ → Settings holds your pilots and their jump skills, seven light and dark themes, a
 colour-blind mode, the interface size, Wanderer, and alerts.
 
 ## Privacy
