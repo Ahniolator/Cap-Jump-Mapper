@@ -96,9 +96,9 @@ encrypted on your computer.
    The column headers must be in it, and the client must be in English.
 2. Click *Scan contracts* at the bottom of the side panel and press Ctrl+V.
 
-Every contract is listed with its price, jumps, fuel cost and total to your destination,
+`Changed in 1.5.2` Every contract is listed with its price, the cynos to your destination, fuel cost and total,
 cheapest first. If you use Wanderer, switch on *Home* to price the trip home instead, through
-the exit with the fewest jumps.
+the exit with the fewest cynos.
 Values the app isn't sure it read correctly are shown in amber; double-click one to correct it.
 *Plan route* loads the selected trip.
 

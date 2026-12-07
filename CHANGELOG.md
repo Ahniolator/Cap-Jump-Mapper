@@ -14,6 +14,9 @@ version matches `APP_VERSION` in `capjump/__init__.py`. The app shows these note
   top of the Wanderer panel shows which chain is used and switches between them. *Screenshot*
   reads one in place of the API's, so there's no need to clear the Wanderer settings first;
   *API* goes back. Kill watch pauses while a screenshot is in use.
+- **Contract scanner counts cynos:** the trip's jumps are now *Cynos to* the destination
+  (*Cynos home* with *Home* on), and the exit column is *Cynos to exit*, so they aren't
+  mistaken for jumps through gates.
 
 ## 1.5.1 - 4 December 2026
 
