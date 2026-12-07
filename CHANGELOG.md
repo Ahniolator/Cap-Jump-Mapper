@@ -20,6 +20,7 @@ version matches `APP_VERSION` in `capjump/__init__.py`. The app shows these note
   cynos are the trip's.
 - **Reset route:** the red ⛔ button, like a "do not enter" sign, at the start of the route
   box clears the origin, destination and waypoints, and ends a move in progress.
+- **Tooltips show sooner:** after half a second of pointing, instead of 0.7 seconds.
 
 ### Changes
 

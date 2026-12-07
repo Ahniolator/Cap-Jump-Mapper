@@ -23,6 +23,8 @@ changing anything the user sees.
 - Don't describe what a control does when its label already says it. No intro paragraphs, no
   notes that restate a setting.
 - Usage hints ("Double-click to...", "Right-click to...") go in a tooltip, not in a label.
+- Tooltips show after `theme.TOOLTIP_DELAY_MS` (500 ms), set once on the app's style. A
+  tooltip isn't timed by hand, except on the map, where one shows at once on hover.
 - Visible explanatory text is kept only where the user can't continue without it: set-up steps
   (the Wanderer API key), warnings and errors.
 - A status is one line, led by a dot in its colour (green, amber, red, or muted when off). Its
