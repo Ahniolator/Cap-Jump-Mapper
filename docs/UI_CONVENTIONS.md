@@ -52,7 +52,8 @@ One name per thing, in every label, tooltip and message:
 - **Move** for flying the route: *Start move*, *Jumped*, *End move*.
 - **Kill watch** for the alerts on kills along a route's holes. Not "cap move".
 - **Cynos** for a contract's trip by jump drive in the contract scanner ("Cynos to 1DQ1-A",
-  "Cynos to exit"), so it isn't read as jumps through gates.
+  "Cynos to exit"), so it isn't read as jumps through gates. With the totals home ("Cynos
+  home") the trip is the one to the exit, so the exit column is *Exit* and only names it.
 - **Hole** for a wormhole connection on the chain; **chain** for the map's systems and holes
   together. A chain comes from the API or from a **screenshot**.
 

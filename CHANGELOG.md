@@ -16,7 +16,14 @@ version matches `APP_VERSION` in `capjump/__init__.py`. The app shows these note
   *API* goes back. Kill watch pauses while a screenshot is in use.
 - **Contract scanner counts cynos:** the trip's jumps are now *Cynos to* the destination
   (*Cynos home* with *Home* on), and the exit column is *Cynos to exit*, so they aren't
-  mistaken for jumps through gates.
+  mistaken for jumps through gates. With *Home* on, the exit column only names the exit: its
+  cynos are the trip's.
+- **Reset route:** the ↺ button after the route box clears the origin, destination and
+  waypoints, and ends a move in progress.
+
+### Changes
+
+- **The route isn't remembered:** the app starts with an empty route instead of the last one.
 
 ## 1.5.1 - 4 December 2026
 
