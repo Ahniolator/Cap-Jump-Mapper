@@ -108,8 +108,8 @@ The screenshot is read on your computer and is never saved or sent anywhere.
 
 - `Changed in 1.5.2` **Route box:** *+ Waypoint* adds a new destination, as in EVE, and the old destination becomes
   a waypoint. Drag a card to reorder it, right-click it to remove it, and use the ↔ button to
-  reverse the route. The ↺ button after it clears the route. The app starts with an empty
-  route each time.
+  reverse the route. The red ⛔ button before it clears the route. The app starts with an
+  empty route each time.
 - **Map:** right-click a system to set it as the origin, destination or a waypoint.
 - **Dotlan links:** paste a Dotlan jump or range link into the route box to load its route and
   ship. The app shows what the link contains before anything changes.

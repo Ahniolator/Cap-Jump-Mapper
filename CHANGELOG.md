@@ -18,8 +18,8 @@ version matches `APP_VERSION` in `capjump/__init__.py`. The app shows these note
   (*Cynos home* with *Home* on), and the exit column is *Cynos to exit*, so they aren't
   mistaken for jumps through gates. With *Home* on, the exit column only names the exit: its
   cynos are the trip's.
-- **Reset route:** the ↺ button after the route box clears the origin, destination and
-  waypoints, and ends a move in progress.
+- **Reset route:** the red ⛔ button, like a "do not enter" sign, at the start of the route
+  box clears the origin, destination and waypoints, and ends a move in progress.
 
 ### Changes
 
