@@ -55,7 +55,7 @@ never checks by itself.
 ## Making a release
 
 1. Raise `APP_VERSION` in `capjump/__init__.py` and add a `## <version> - <date>` section at the
-   top of `CHANGELOG.md`.
+   top of `CHANGELOG.md`. Its lines follow `docs/PATCH_NOTES.md`.
 2. Run `build.bat`.
 3. Run `.venv\Scripts\python.exe tools\make_release.py`. It runs the self-test and writes the
    exe, its `.sha256` file and `notes.md` to `release\v<version>\`. Nothing is uploaded.

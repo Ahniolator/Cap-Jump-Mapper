@@ -3,48 +3,42 @@
 One section per released version, newest first. The heading is `## <version> - <date>`; the
 version matches `APP_VERSION` in `capjump/__init__.py`. The app shows these notes under
 ☰ → Help → What's new, and `tools/make_release.py` copies a section into the GitHub release.
+From 1.5.2 on, a section follows `docs/PATCH_NOTES.md`: one short line per change, under *New*,
+*Changes* and *Fixes*.
 
 ## 1.5.2 - 6 December 2026
 
 > **Pre-release:** Not on the Releases page yet.
 
-### Improvements
+### New
 
-- **API or screenshot:** with the map's API key set up, an *API* | *Screenshot* toggle at the
-  top of the Wanderer panel shows which chain is used and switches between them. *Screenshot*
-  reads one in place of the API's, so there's no need to clear the Wanderer settings first;
-  *API* goes back. Kill watch pauses while a screenshot is in use.
-- **Contract scanner counts cynos:** the trip's jumps are now *Cynos to* the destination
-  (*Cynos home* with *Home* on), and the exit column is *Cynos to exit*, so they aren't
-  mistaken for jumps through gates. With *Home* on, the exit column only names the exit: its
-  cynos are the trip's.
-- **Reset route:** the red ⛔ button, like a "do not enter" sign, at the start of the route
-  box clears the origin, destination and waypoints, and ends a move in progress.
-- **Tooltips show sooner:** after half a second of pointing, instead of 0.7 seconds.
-- **Fewer steps for the everyday things**, after counting the clicks, keys and pointer travel
-  of every task:
-  - **Typing a route:** Enter on the origin moves on to the destination. Tab takes the first
-    match for part of a name, as Enter does. A click on a field that holds a name selects it,
-    so typing replaces it.
-  - **Ship:** Enter takes the first ship that matches what is typed.
-  - **Waypoints:** *Remove from route* is the first entry of a card's right-click menu, and
-    the only one unless the card is being typed in.
-  - **Route options** sit right after the route box, not at the far end of the bar.
-  - **Kickout stations and incursions** are set under *More options*, in one or two clicks.
-    They are no longer in Settings.
-  - **Exit alerts:** right-click a system on the map and choose *Watch for exits*.
-  - **Routes home through an exit** are in the map's right-click menu too.
-  - **Contract scanner:** a double-click on a contract plans its trip.
-  - **Pilots:** a pilot's name is typed on the Pilots page itself. *New* makes a pilot with its
-    name ready to type over; the separate name box and *Rename...* are gone.
-
-- **A cleaner start:** with no route, the route table's column headers, the buttons over it
-  (*Copy route*, *Open on Dotlan*, *Alternative midpoints*, *Start move*) and *Fit route* on
-  the map are hidden: they had nothing to act on. They come back with the route.
+- Added a *Reset route* button, the red ⛔ before the route box.
+- Added *Watch for exits* to the map's right-click menu: an exit alert for the ship and
+  skills in use.
+- Added *From Home via exit* and *To Home via exit* to the map's right-click menu on an exit.
+- Added an *API* | *Screenshot* toggle to the Wanderer panel, to use a screenshot's chain in
+  place of the API's.
+- A double-click on a contract now plans its trip.
 
 ### Changes
 
-- **The route isn't remembered:** the app starts with an empty route instead of the last one.
+- The route is no longer remembered: the app starts with an empty route, and your saved
+  route is cleared.
+- Enter on the origin now moves on to an empty destination.
+- Tab now takes the first match for part of a system's name, and Enter does for a ship's.
+- A click on a field that holds a name now selects the name.
+- *Remove from route* is now first in a route card's right-click menu.
+- Moved the route options next to the route box (were at the far end of the bar).
+- Moved the kickout station and incursion rules from Settings to *More options*.
+- With no route, the route table's headers, the buttons over it and *Fit route* are now
+  hidden.
+- *Start move* is now hidden when it can't be used (was greyed).
+- Kill watch now pauses while a screenshot's chain is in use.
+- The contract scanner now counts cynos: *Cynos to* the destination, *Cynos home* and
+  *Cynos to exit* (were *Jumps* and *Exit*).
+- With *Home* on, the contract scanner's exit column now only names the exit.
+- A pilot's name is now typed on the Pilots page; removed *Rename...* and its name box.
+- Tooltips now show after 0.5 s (was 0.7 s).
 
 ## 1.5.1 - 4 December 2026
 
