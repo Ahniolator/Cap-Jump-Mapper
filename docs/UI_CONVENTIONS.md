@@ -82,7 +82,12 @@ One name per thing, in every label, tooltip and message:
 - A note that isn't a warning is `theme.MUTED`, not amber ("size not confirmed"). Amber and ⚠
   are for what changes a decision.
 - A button that can't do anything now is hidden when its row still makes sense without it
-  (*Dock here*), not shown disabled.
+  (*Dock here*), not shown disabled. Nor is it shown looking ready: with no route, the
+  buttons over the route table, the table's column headers and *Fit route* are hidden
+  (`MainWindow._sync_route_tools`).
+- `.build-tmp/clutter/measure.py` counts what every screen draws (texts, colours, repeats,
+  empty columns, greyed controls) and `report.py` flags the areas: run them after a change
+  that adds something to a screen.
 - A highlight on the map shows while it is the subject: The exits' jump range with the
   Wanderer panel in front or a route that uses Home, the selected system's range with a
   selection. The plates at the top left say what each colour is.

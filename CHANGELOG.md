@@ -38,6 +38,10 @@ version matches `APP_VERSION` in `capjump/__init__.py`. The app shows these note
   - **Pilots:** a pilot's name is typed on the Pilots page itself. *New* makes a pilot with its
     name ready to type over; the separate name box and *Rename...* are gone.
 
+- **A cleaner start:** with no route, the route table's column headers, the buttons over it
+  (*Copy route*, *Open on Dotlan*, *Alternative midpoints*, *Start move*) and *Fit route* on
+  the map are hidden: they had nothing to act on. They come back with the route.
+
 ### Changes
 
 - **The route isn't remembered:** the app starts with an empty route instead of the last one.
