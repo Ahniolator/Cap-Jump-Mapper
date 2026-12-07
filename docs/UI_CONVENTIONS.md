@@ -35,7 +35,12 @@ changing anything the user sees.
   name, or the first listed match for part of one, as Enter does; ✕ and Esc put back what
   was there. A click on either works with the list of matches open. Qt's clear button shows
   only while the field isn't typed in: one ✕ at a time.
-- A link in a line of text (*Change*, *Clear*, *Set up in Settings*) is `theme.ACCENT_2`
+- A click into a field that holds a value selects it, so typing replaces it (a second click
+  puts the caret). A field a pop-up or dialog opens on has its value selected too.
+- Enter and Tab both take the first listed match for part of a name (systems and ships), and
+  Enter moves on when the next field is the obvious one (the origin to an empty destination,
+  a new pilot's name to its skills).
+- A link in a line of text (*Clear*, *Set up in Settings*) is `theme.ACCENT_2`
   without an underline.
 - Menu paths are written from the button: "☰ → Help → About".
 
@@ -140,7 +145,16 @@ One name per thing, in every label, tooltip and message:
   keyboard shortcuts besides the standard ones of a field or dialog (Ctrl+V, Esc, Enter).
 - A right-click menu holds only what a click on the same thing doesn't already do. Two
   actions that differ in one word share a submenu ("Plan route" → "From exit", "To exit",
-  "From Home via exit", "To Home via exit").
+  "From Home via exit", "To Home via exit"). What the menu is most opened for comes first: a
+  route card's *Remove from route* is over Qt's text entries, and alone when the card isn't
+  being typed in.
+- What changes a route is set in one or two steps where the route is: the options follow the
+  route box, and the kickout and incursion rules are under *More options*, not in Settings.
+  Settings is for what is set once (pilots, display, Wanderer, alerts).
+- A task that is done often has a way that needs no dialog (*Watch for exits* in the map's
+  menu makes an exit alert with the ship and skill in use; Settings changes the details).
+  `.build-tmp/usability/run.py` counts each task's steps, pointer travel and time on the real
+  window: run it after a change to a flow.
 - Settings that are changed rarely sit in a `widgets.Popover` under a button, not on the bar.
 - The map's controls float on it (`MainWindow._place_floats`): the view at the top left, the
   search box (`widgets.SystemSearch`) and the labels at the top right, Fit route at the

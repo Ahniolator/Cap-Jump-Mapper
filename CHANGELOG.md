@@ -21,6 +21,22 @@ version matches `APP_VERSION` in `capjump/__init__.py`. The app shows these note
 - **Reset route:** the red ⛔ button, like a "do not enter" sign, at the start of the route
   box clears the origin, destination and waypoints, and ends a move in progress.
 - **Tooltips show sooner:** after half a second of pointing, instead of 0.7 seconds.
+- **Fewer steps for the everyday things**, after counting the clicks, keys and pointer travel
+  of every task:
+  - **Typing a route:** Enter on the origin moves on to the destination. Tab takes the first
+    match for part of a name, as Enter does. A click on a field that holds a name selects it,
+    so typing replaces it.
+  - **Ship:** Enter takes the first ship that matches what is typed.
+  - **Waypoints:** *Remove from route* is the first entry of a card's right-click menu, and
+    the only one unless the card is being typed in.
+  - **Route options** sit right after the route box, not at the far end of the bar.
+  - **Kickout stations and incursions** are set under *More options*, in one or two clicks.
+    They are no longer in Settings.
+  - **Exit alerts:** right-click a system on the map and choose *Watch for exits*.
+  - **Routes home through an exit** are in the map's right-click menu too.
+  - **Contract scanner:** a double-click on a contract plans its trip.
+  - **Pilots:** a pilot's name is typed on the Pilots page itself. *New* makes a pilot with its
+    name ready to type over; the separate name box and *Rename...* are gone.
 
 ### Changes
 

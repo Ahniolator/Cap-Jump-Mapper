@@ -72,19 +72,21 @@ encrypted on your computer.
   your destination and how many holes it is from home; point at it for the hole size and the
   rest. The exits' jump range shows on the map while the Wanderer tab is open or the route
   uses Home.
-- **Home in the route box:** use *Home* as the origin or destination. The exit with the fewest
+- `Changed in 1.5.2` **Home in the route box:** use *Home* as the origin or destination. The exit with the fewest
   jumps wins; at the same jumps, a chain without warnings, then the one with the fewest holes.
   The holes show in the route table after the exit (or before it, leaving home), and the route
   is planned again when your chain changes. To go through a particular exit, put it next to
-  *Home* in the route box, or right-click it and choose *Plan route* → *From Home via exit* or
-  *To Home via exit*. *From exit* and *To exit* make the exit itself the origin or destination.
+  *Home* in the route box, or right-click it, in the Wanderer panel or on the map, and choose
+  *Plan route* → *From Home via exit* or *To Home via exit*. In the panel, *From exit* and
+  *To exit* make the exit itself the origin or destination.
 - **Ship rules:** titans and supercarriers can't use wormholes. Exits into high-sec are only
   listed for jump freighters and Black Ops.
 - **Wormholes between k-space systems:** a hole on your Wanderer map that joins two k-space
   systems shows on the map as a teal arc, if your ship fits through it.
-- **Exit alerts** (☰ → Settings → Alerts & tray): pick the systems to watch, each with its own
-  ship, skills and number of jumps. All the exits that open in one refresh come in one
-  notification.
+- `Changed in 1.5.2` **Exit alerts:** right-click a system on the map and choose *Watch for exits* to be told
+  when an exit opens within 2 jumps of it for the ship and skills in use. ☰ → Settings →
+  Alerts & tray lists the watched systems, each with its own ship, skills and number of jumps.
+  All the exits that open in one refresh come in one notification.
 - **Kill watch:** a route that uses Home has a *Kill watch* switch over its table. You get an
   alert for any kill on the holes between home and the route's exit, or one hole off them. The
   watch follows the route to another exit, and stays on until you switch it off or press
@@ -100,23 +102,25 @@ encrypted on your computer.
 cheapest first. If you use Wanderer, switch on *Home* to price the trip home instead, through
 the exit with the fewest cynos, which is then named in the *Exit* column.
 Values the app isn't sure it read correctly are shown in amber; double-click one to correct it.
-*Plan route* loads the selected trip.
+A double-click on a contract, or *Plan route*, loads its trip.
 
 The screenshot is read on your computer and is never saved or sent anywhere.
 
 ## Planning a route
 
-- `Changed in 1.5.2` **Route box:** *+ Waypoint* adds a new destination, as in EVE, and the old destination becomes
-  a waypoint. Drag a card to reorder it, right-click it to remove it, and use the ↔ button to
-  reverse the route. The red ⛔ button before it clears the route. The app starts with an
-  empty route each time.
+- `Changed in 1.5.2` **Route box:** type the origin and press Enter, and the destination is next: no mouse in
+  between. Enter or Tab takes the first match for part of a name. A click on a card selects its
+  name, so typing replaces it. *+ Waypoint* adds a new destination, as in EVE, and the old
+  destination becomes a waypoint. Drag a card to reorder it, right-click it to remove it, and
+  use the ↔ button to reverse the route. The red ⛔ button before it clears the route. The app
+  starts with an empty route each time.
 - **Map:** right-click a system to set it as the origin, destination or a waypoint.
 - **Dotlan links:** paste a Dotlan jump or range link into the route box to load its route and
   ship. The app shows what the link contains before anything changes.
 - **Optimize:** *Fewest jumps* or *Least fuel*. **Midpoints:** *Any midpoint*, *Prefer stations*
   or *Stations only*.
-- **More options** (the sliders button): the fatigue you already have, and your kickout
-  station and incursion rules.
+- `Changed in 1.5.2` **More options** (the sliders button): the fatigue you already have, whether kickout
+  stations are used, and whether routes keep out of incursions.
 - **Alternative midpoints:** double-click a row in the table to see every other system that
   works as that jump, and the fuel each one adds or saves.
 - **Warnings:** a high-sec origin, a kickout dock, risky holes and a route that needs more
@@ -155,8 +159,8 @@ right to refresh it now.
 
 ## Settings
 
-☰ → Settings holds your pilots and their jump skills, the kickout station rule, seven light and
-dark themes, a colour-blind mode, the interface size, Wanderer, and alerts.
+`Changed in 1.5.2` ☰ → Settings holds your pilots and their jump skills, seven light and dark themes, a
+colour-blind mode, the interface size, Wanderer, and alerts.
 
 ## Privacy
 
