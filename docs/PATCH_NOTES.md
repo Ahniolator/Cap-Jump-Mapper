@@ -48,7 +48,7 @@ Exile's 3.30.0 content update, its 3.30.0d patch and a hotfix.
   **Removed**, **Fixed**), or names the thing and says what it does now ("Tab now takes the
   first match", "The route is no longer remembered").
 - A control is called by its label, in italics: *More options*.
-- A number that changed gives both: "after 0.5 s (was 0.7 s)".
+- A number that changed gives both: "after 0.4 s (was 0.7 s)".
 - A fix says what went wrong on screen: "Fixed the list of matches hiding ✓ and ✕." Not what
   was wrong in the code.
 - No reasons, no how it was done, no how to use it. The README says how to use the app.

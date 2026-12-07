@@ -38,7 +38,7 @@ From 1.5.2 on, a section follows `docs/PATCH_NOTES.md`: one short line per chang
   *Cynos to exit* (were *Jumps* and *Exit*).
 - With *Home* on, the contract scanner's exit column now only names the exit.
 - A pilot's name is now typed on the Pilots page; removed *Rename...* and its name box.
-- Tooltips now show after 0.5 s (was 0.7 s).
+- Tooltips now show after 0.4 s (was 0.7 s).
 
 ## 1.5.1 - 4 December 2026
 
