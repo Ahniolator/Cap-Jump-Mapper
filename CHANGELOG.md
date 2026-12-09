@@ -14,10 +14,14 @@ From 1.5.2 on, a section follows `docs/PATCH_NOTES.md`: one short line per chang
 
 - Added a *No cyno* warning when a route lands in an incursion system, where only covert cynos can be lit.
 - Added a *Kill hotspot* warning when a route lands in a system with over 20 kills in the last hour.
+- Added the *No cyno* warning to the contract scanner when its destination is in an incursion system.
 
 ### Changes
 
 - Midpoints now avoid systems with more kills and jumps in the last hour, without adding a jump.
+- Midpoints, jump ranges and chosen exits no longer include incursion systems, except for Black Ops ships.
+- *Avoid incursions* now shows only with a Black Ops ship selected.
+- *Alternative midpoints* now marks incursion systems.
 
 ## 1.5.2 - 6 December 2026
 

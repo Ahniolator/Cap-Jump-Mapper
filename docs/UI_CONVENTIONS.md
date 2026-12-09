@@ -84,7 +84,9 @@ One name per thing, in every label, tooltip and message:
 - A button that can't do anything now is hidden when its row still makes sense without it
   (*Dock here*), not shown disabled. Nor is it shown looking ready: with no route, the
   buttons over the route table, the table's column headers and *Fit route* are hidden
-  (`MainWindow._sync_route_tools`).
+  (`MainWindow._sync_route_tools`). A setting that changes nothing for the ship in use
+  is hidden too: *Avoid incursions* shows only with a Black Ops, the one ship that can
+  land in an incursion.
 - `.build-tmp/clutter/measure.py` counts what every screen draws (texts, colours, repeats,
   empty columns, greyed controls) and `report.py` flags the areas: run them after a change
   that adds something to a screen.

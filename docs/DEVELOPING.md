@@ -175,6 +175,14 @@ Testing it needs no real map:
   rounded down per jump as Dotlan does. Checked against Dotlan: Rhea 5/4/4, Jita → Yvangier =
   34,133 isotopes.
 - No jumps into high-sec (true sec ≥ 0.45), Pochven, Zarzakh or Jove regions.
+- An incursion jams every cyno but a covert one in its systems, at any influence (EVE
+  University's wiki; CCP's own pages don't say). So for every ship but a Black Ops
+  (`routing.cyno_jammed`) they are no midpoint, no exit picked for a trip home or a
+  contract, and not in a jump range. One the user names (a waypoint, the destination, the
+  exit beside Home) is still planned, with a *No cyno* warning.
+- Kills and jumps in the last hour add to a midpoint's station penalty in steps
+  (`routing.KILL_STEPS`, `JUMP_STEPS`), never at the cost of a jump, and only while the
+  live data is under 2 hours old.
 - Fatigue uses the ship's fatigue multiplier from the SDE: cooldown = max(fatigue/10, 1 + effLY),
   capped at 30 min; fatigue = max(fatigue, 10) × (1 + effLY), capped at 5 h.
 - Fuel bay: SDE attribute 1549, or `model.FUEL_BAY_M3` by ship group when the data file has

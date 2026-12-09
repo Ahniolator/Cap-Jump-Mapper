@@ -120,8 +120,8 @@ The screenshot is read on your computer and is never saved or sent anywhere.
 - `Changed in 1.5.3` **Optimize:** *Fewest jumps* or *Least fuel*. **Midpoints:** *Any midpoint*, *Prefer stations*
   or *Stations only*. Midpoints with fewer kills and jumps in the last hour are preferred, but
   never at the cost of an extra jump.
-- **More options** (the sliders button): the fatigue you already have, whether kickout
-  stations are used, and whether routes keep out of incursions.
+- `Changed in 1.5.3` **More options** (the sliders button): the fatigue you already have and whether kickout
+  stations are used. With a Black Ops ship, also whether midpoints keep out of incursions.
 - **Alternative midpoints:** double-click a row in the table to see every other system that
   works as that jump, and the fuel each one adds or saves.
 - **Warnings:** a high-sec origin, a kickout dock, risky holes and a route that needs more
@@ -153,10 +153,11 @@ destination.
 
 Scroll to zoom, drag to pan, and hover over a system for its details. Click a system to select
 it: its stations show in the System panel, and every system within jump range is highlighted.
-*Find system* at the top of the map selects one by name. `Changed in 1.5.3` Incursions show as gold clouds (only
-covert cynos can be lit in them, and a route that lands in one warns you), and systems with
-more than 20 kills in the last hour get a disc that turns from orange to red as the kills rise.
-Live data refreshes every 30 minutes; click the *Live* mark at the top right to refresh it now.
+*Find system* at the top of the map selects one by name. `Changed in 1.5.3` Incursions show as gold clouds. Only
+covert cynos can be lit in them, so for every ship but a Black Ops they are never a midpoint
+and are left out of a jump range, and a route you send into one warns you. Systems with more
+than 20 kills in the last hour get a disc that turns from orange to red as the kills rise. Live
+data refreshes every 30 minutes; click the *Live* mark at the top right to refresh it now.
 
 ## Settings
 
