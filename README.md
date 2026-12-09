@@ -153,10 +153,10 @@ destination.
 
 Scroll to zoom, drag to pan, and hover over a system for its details. Click a system to select
 it: its stations show in the System panel, and every system within jump range is highlighted.
-*Find system* at the top of the map selects one by name. `Changed in 1.5.3` Incursions show as gold
-clouds (no cyno can be lit in them, and a route that lands in one warns you), and systems with more than 20 kills in the last hour get a disc that turns from orange
-to red as the kills rise. Live data refreshes every 30 minutes; click the *Live* mark at the top
-right to refresh it now.
+*Find system* at the top of the map selects one by name. `Changed in 1.5.3` Incursions show as gold clouds (only
+covert cynos can be lit in them, and a route that lands in one warns you), and systems with
+more than 20 kills in the last hour get a disc that turns from orange to red as the kills rise.
+Live data refreshes every 30 minutes; click the *Live* mark at the top right to refresh it now.
 
 ## Settings
 
