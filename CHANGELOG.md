@@ -12,6 +12,7 @@ From 1.5.2 on, a section follows `docs/PATCH_NOTES.md`: one short line per chang
 
 ### New
 
+- Added a *No cyno* warning when a route lands in an incursion system, where cynos can't be lit.
 - Added a *Kill hotspot* warning when a route lands in a system with over 20 kills in the last hour.
 
 ### Changes
