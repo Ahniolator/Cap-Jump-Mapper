@@ -9,6 +9,9 @@ exit your chain opens into that your capital can fit through, and plans the jump
 [**Download for Windows**](https://github.com/Ahniolator/Cap-Jump-Mapper/releases/latest) · Free ·
 Nothing to install · Updates itself
 
+> **Pre-release:** Parts marked `New in 1.5.3` or `Changed in 1.5.3` are in a version that
+> isn't on the Releases page yet. The download is 1.5.2.
+
 ![The Wanderer panel listing the exits a Rhea can use, with jump range rings drawn from each exit on the map](docs/screenshot.png)
 
 ## What makes it different
@@ -114,8 +117,9 @@ The screenshot is read on your computer and is never saved or sent anywhere.
 - **Map:** right-click a system to set it as the origin, destination or a waypoint.
 - **Dotlan links:** paste a Dotlan jump or range link into the route box to load its route and
   ship. The app shows what the link contains before anything changes.
-- **Optimize:** *Fewest jumps* or *Least fuel*. **Midpoints:** *Any midpoint*, *Prefer stations*
-  or *Stations only*.
+- `Changed in 1.5.3` **Optimize:** *Fewest jumps* or *Least fuel*. **Midpoints:** *Any midpoint*, *Prefer stations*
+  or *Stations only*. Midpoints with fewer kills and jumps in the last hour are preferred, but
+  never at the cost of an extra jump.
 - **More options** (the sliders button): the fatigue you already have, whether kickout
   stations are used, and whether routes keep out of incursions.
 - **Alternative midpoints:** double-click a row in the table to see every other system that

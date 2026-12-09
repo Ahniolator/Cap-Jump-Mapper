@@ -6,6 +6,18 @@ version matches `APP_VERSION` in `capjump/__init__.py`. The app shows these note
 From 1.5.2 on, a section follows `docs/PATCH_NOTES.md`: one short line per change, under *New*,
 *Changes* and *Fixes*.
 
+## 1.5.3 - 8 December 2026
+
+> **Pre-release:** Not on the Releases page yet.
+
+### New
+
+- Added a *Kill hotspot* warning when a route lands in a system with over 20 kills in the last hour.
+
+### Changes
+
+- Midpoints now avoid systems with more kills and jumps in the last hour, without adding a jump.
+
 ## 1.5.2 - 6 December 2026
 
 ### New
