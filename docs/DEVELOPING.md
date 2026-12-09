@@ -183,6 +183,16 @@ Testing it needs no real map:
 - Kills and jumps in the last hour add to a midpoint's station penalty in steps
   (`routing.KILL_STEPS`, `JUMP_STEPS`), never at the cost of a jump, and only while the
   live data is under 2 hours old.
+- A jump freighter's route to high-sec (`highsec.py`) ends at an entrance: a system it can
+  jump to with a stargate into the destination's high-sec, reached from there without
+  leaving high-sec (`gate_tree`, the game's own safer route). Every entrance is scored in
+  jumps: the jumps to it (light years over the range with *Least fuel*), `RISK_JUMPS` (2.5)
+  per penalty point of its dock and its kills and jumps, and `GATE_JUMPS` (0.1) per gate.
+  So a questionable dock or 10 kills is worth a jump more to avoid, and ten gates weigh as
+  much as a jump. `Planner.reach` gives the jumps to every entrance from one search. The
+  stop before the destination counts as an entrance without a jump or a penalty when it has
+  such a gate, and a high-sec origin in the same high-sec is flown by gate when no jump
+  saves enough. From Home, the exit and the entrance are chosen together.
 - Fatigue uses the ship's fatigue multiplier from the SDE: cooldown = max(fatigue/10, 1 + effLY),
   capped at 30 min; fatigue = max(fatigue, 10) × (1 + effLY), capped at 5 h.
 - Fuel bay: SDE attribute 1549, or `model.FUEL_BAY_M3` by ship group when the data file has

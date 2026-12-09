@@ -61,6 +61,9 @@ One name per thing, in every label, tooltip and message:
 - **Cynos** for a contract's trip by jump drive in the contract scanner ("Cynos to 1DQ1-A",
   "Cynos to exit"), so it isn't read as jumps through gates. With the totals home ("Cynos
   home") the trip is the one to the exit, so the exit column is *Exit* and only names it.
+- **Entrance** for the system a jump freighter's last jump lands in, with a stargate into
+  the destination's high-sec. **Gates** for the stargate jumps from there ("3 gates to
+  Jita"): a *jump* is always by jump drive.
 - **Hole** for a wormhole connection on the chain; **chain** for the map's systems and holes
   together. A chain comes from the API or from a **screenshot**.
 

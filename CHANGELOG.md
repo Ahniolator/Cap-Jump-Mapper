@@ -12,8 +12,10 @@ From 1.5.2 on, a section follows `docs/PATCH_NOTES.md`: one short line per chang
 
 ### New
 
+- Added routes to a high-sec destination for jump freighters, ending at the safest entrance with the gates from there.
 - Added a *No cyno* warning when a route lands in an incursion system, where only covert cynos can be lit.
 - Added a *Kill hotspot* warning when a route lands in a system with over 20 kills in the last hour.
+- Added the stargates from the entrance to a high-sec destination as a dashed line on the map.
 - Added the *No cyno* warning to the contract scanner when its destination is in an incursion system.
 
 ### Changes
