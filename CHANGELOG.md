@@ -6,7 +6,7 @@ version matches `APP_VERSION` in `capjump/__init__.py`. The app shows these note
 From 1.5.2 on, a section follows `docs/PATCH_NOTES.md`: one short line per change, under *New*,
 *Changes* and *Fixes*.
 
-## 1.5.3 - 8 December 2026
+## 1.5.3 - 9 December 2026
 
 > **Pre-release:** Not on the Releases page yet.
 
