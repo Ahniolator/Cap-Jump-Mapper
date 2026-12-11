@@ -9,9 +9,6 @@ exit your chain opens into that your capital can fit through, and plans the jump
 [**Download for Windows**](https://github.com/Ahniolator/Cap-Jump-Mapper/releases/latest) · Free ·
 Nothing to install · Updates itself
 
-> **Pre-release:** Parts marked `New in 1.5.3` or `Changed in 1.5.3` are in a version that
-> isn't on the Releases page yet. The download is 1.5.2.
-
 ![The Wanderer panel listing the exits a Rhea can use, with jump range rings drawn from each exit on the map](docs/screenshot.png)
 
 ## What makes it different
@@ -117,12 +114,12 @@ The screenshot is read on your computer and is never saved or sent anywhere.
 - **Map:** right-click a system to set it as the origin, destination or a waypoint.
 - **Dotlan links:** paste a Dotlan jump or range link into the route box to load its route and
   ship. The app shows what the link contains before anything changes.
-- `Changed in 1.5.3` **Optimize:** *Fewest jumps* or *Least fuel*. **Midpoints:** *Any midpoint*, *Prefer stations*
+- **Optimize:** *Fewest jumps* or *Least fuel*. **Midpoints:** *Any midpoint*, *Prefer stations*
   or *Stations only*. Midpoints with fewer kills and jumps in the last hour are preferred, but
   never at the cost of an extra jump.
-- `Changed in 1.5.3` **More options** (the sliders button): the fatigue you already have and whether kickout
+- **More options** (the sliders button): the fatigue you already have and whether kickout
   stations are used. With a Black Ops ship, also whether midpoints keep out of incursions.
-- `New in 1.5.3` **Jump freighters to high-sec:** with a jump freighter the destination can be in high-sec.
+- **Jump freighters to high-sec:** with a jump freighter the destination can be in high-sec.
   The last jump lands at an entrance, a system with a stargate into that high-sec, and the
   route shows the gates from there to the destination. The entrance is picked for its dock and
   its kills in the last hour before the jumps to it, so the route may take a jump more to land
@@ -158,7 +155,7 @@ destination.
 
 Scroll to zoom, drag to pan, and hover over a system for its details. Click a system to select
 it: its stations show in the System panel, and every system within jump range is highlighted.
-*Find system* at the top of the map selects one by name. `Changed in 1.5.3` Incursions show as gold clouds. Only
+*Find system* at the top of the map selects one by name. Incursions show as gold clouds. Only
 covert cynos can be lit in them, so for every ship but a Black Ops they are never a midpoint
 and are left out of a jump range, and a route you send into one warns you. Systems with more
 than 20 kills in the last hour get a disc that turns from orange to red as the kills rise. Live
