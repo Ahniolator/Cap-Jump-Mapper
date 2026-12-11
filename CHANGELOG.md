@@ -6,7 +6,7 @@ version matches `APP_VERSION` in `capjump/__init__.py`. The app shows these note
 From 1.5.2 on, a section follows `docs/PATCH_NOTES.md`: one short line per change, under *New*,
 *Changes* and *Fixes*.
 
-## 1.5.3 - 9 December 2026
+## 1.5.3 - 10 December 2026
 
 > **Pre-release:** Not on the Releases page yet.
 
@@ -24,6 +24,11 @@ From 1.5.2 on, a section follows `docs/PATCH_NOTES.md`: one short line per chang
 - Midpoints, jump ranges and chosen exits no longer include incursion systems, except for Black Ops ships.
 - *Avoid incursions* now shows only with a Black Ops ship selected.
 - *Alternative midpoints* now marks incursion systems.
+
+### Fixes
+
+- Fixed systems under a temporary name not being named in a Wanderer screenshot with pictures behind them.
+- Fixed a long name on a system's second line not being read in a small Wanderer screenshot.
 
 ## 1.5.2 - 6 December 2026
 

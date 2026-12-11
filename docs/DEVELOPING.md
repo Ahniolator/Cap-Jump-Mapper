@@ -108,7 +108,13 @@ How it reads, after Wanderer's own source (SolarSystemNode, SolarSystemEdge,
   (`_frames`), once the other boxes have given the size.
 - **Names** are the first text line of a box, matched to a system that exists; the class or
   security before the name is a check. Where the map shows a temporary name there, the
-  system's own name is the second line. A system whose name is nowhere on the picture keeps
+  system's own name is the second line, with what the map adds after it ("Tama 4J"). A
+  picture behind the box can be taken for letters of the first line, so that line is read
+  from up to four cuts (`_line(which=...)`: its first words, all of it, its place as it
+  lies, that place up to the last bright pixel) and the reading the text model is surest
+  of is kept. A second line that spells a system's name to the letter names the system
+  even where no reading gave its security, but marked for a look. A security before the
+  name rules out a wormhole system. A system whose name is nowhere on the picture keeps
   its place in the chain under a stand-in ID (`wanderer.stand_in`): it can't be an exit.
   Each line is cut from its share of the box's height (`HEAD`, `SECOND`), but at some
   zooms the browser puts the second line a few pixels higher. For a system that is still
@@ -166,7 +172,7 @@ Testing it needs no real map:
   pictures are in the app, as its own smaller copies.
 - `tools/score_wanderer_reader.py <dir> [-v]` reads every picture and compares the chain with
   its API output, fact by fact.
-- `tests/test_wanderer_shot.py` does the same on six small pictures in `tests/wanderer_maps`.
+- `tests/test_wanderer_shot.py` does the same on seven small pictures in `tests/wanderer_maps`.
 
 ## Mechanics
 
