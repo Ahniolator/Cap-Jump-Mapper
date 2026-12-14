@@ -192,13 +192,17 @@ Testing it needs no real map:
 - A jump freighter's or a Black Ops' route to high-sec (`highsec.py`, for the ships in
   `wanderer.GATE_GROUPS`) ends at an entrance: a system it can jump to with a stargate into the
   destination's high-sec, reached from there without leaving high-sec (`gate_tree`, the game's own
-  safer route). Every entrance is scored in jumps: the jumps to it (light years over the range with
-  *Least fuel*), `RISK_JUMPS` (2.5) per penalty point of its dock and its kills and jumps, and
-  `GATE_JUMPS` (0.1) per gate. So a questionable dock or 10 kills is worth a jump more to avoid, and
-  ten gates weigh as much as a jump. `Planner.reach` gives the jumps to every entrance from one
-  search. The stop before the destination counts as an entrance without a jump or a penalty when it
-  has such a gate, and a high-sec origin in the same high-sec is flown by gate when no jump saves
-  enough. From Home, the exit and the entrance are chosen together.
+  safer route). Every entrance is scored in jumps, so that safety comes before gates and gates
+  before jumps: the jumps to it (light years over the range with *Least fuel*), `GATE_JUMPS` (2) per
+  gate, and `RISK_JUMPS` (40, as much as 20 gates) per penalty point of its dock, of its kills and
+  jumps, and of the kill hotspots on its gates (`gate_risk`: over 20 kills in a system between the
+  entrance and the destination). So a gate fewer is worth two jumps more, and a questionable dock or
+  10 kills is worth 10 gates more to avoid. `Planner.reach` gives the jumps to every entrance from
+  one search. The stop before the destination counts as an entrance without a jump or a penalty of
+  its own when it has such a gate: an origin competes with the others on its gates, and a waypoint
+  is kept for up to `NAMED_GATES` (10) gates more than another would take. A high-sec origin in the
+  same high-sec is flown by gate when no jump saves enough. From Home, the exit and the entrance are
+  chosen together.
 - Fatigue uses the ship's fatigue multiplier from the SDE: cooldown = max(fatigue/10, 1 + effLY),
   capped at 30 min; fatigue = max(fatigue, 10) × (1 + effLY), capped at 5 h.
 - Fuel bay: SDE attribute 1549, or `model.FUEL_BAY_M3` by ship group when the data file has

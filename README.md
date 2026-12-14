@@ -124,9 +124,10 @@ The screenshot is read on your computer and is never saved or sent anywhere.
   stations are used. With a Black Ops ship, also whether midpoints keep out of incursions.
 - `Changed in 1.5.4` **High-sec destinations:** with a jump freighter or a Black Ops ship the destination can be in
   high-sec. The last jump lands at an entrance, a system with a stargate into that high-sec, and the
-  route shows the gates from there to the destination. The entrance is picked for its dock and its
-  kills in the last hour before the jumps to it, so the route may take a jump more to land somewhere
-  safer. A waypoint with a gate into that high-sec is the entrance used.
+  route shows the gates from there to the destination. The entrance is picked for safety first (its
+  dock, its kills in the last hour and any kill hotspot on the gates behind it), then for the fewest
+  gates, and last for the jumps to it. A waypoint with a gate into that high-sec is the entrance
+  used.
 - **Alternative midpoints:** double-click a row in the table to see every other system that
   works as that jump, and the fuel each one adds or saves.
 - **Warnings:** a high-sec origin, a kickout dock, risky holes and a route that needs more

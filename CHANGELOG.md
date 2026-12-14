@@ -13,6 +13,8 @@ From 1.5.2 on, a section follows `docs/PATCH_NOTES.md`: one short line per chang
 ### Changes
 
 - Routes to a high-sec destination now work for Black Ops ships as they do for jump freighters.
+- Entrances to high-sec are now picked for safety first, then the fewest gates, then the fewest jumps.
+- A kill hotspot on the gates to a high-sec destination now counts against its entrance.
 
 ## 1.5.3 - 10 December 2026
 
