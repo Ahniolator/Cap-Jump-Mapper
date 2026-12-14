@@ -8,8 +8,6 @@ From 1.5.2 on, a section follows `docs/PATCH_NOTES.md`: one short line per chang
 
 ## 1.5.4 - 13 December 2026
 
-> **Pre-release:** Not on the Releases page yet.
-
 ### Changes
 
 - Routes to a high-sec destination now work for Black Ops ships as they do for jump freighters.
