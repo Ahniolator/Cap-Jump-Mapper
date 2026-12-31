@@ -13,6 +13,7 @@ From 1.5.2 on, a section follows `docs/PATCH_NOTES.md`: one short line per chang
 ### New
 
 - Added *Gate before first jump* under *More options*, starting a route with one stargate when that saves a jump.
+- Added the gate only for jump freighters and Black Ops ships, with the origin and gate system both in high-sec.
 - Added a note under a route's totals when a gate first would save a jump, with a link to switch.
 
 ### Changes
