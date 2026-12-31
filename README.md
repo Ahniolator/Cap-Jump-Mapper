@@ -9,9 +9,6 @@ exit your chain opens into that your capital can fit through, and plans the jump
 [**Download for Windows**](https://github.com/Ahniolator/Cap-Jump-Mapper/releases/latest) · Free ·
 Nothing to install · Updates itself
 
-> **Pre-release:** Parts marked `New in 1.5.5` or `Changed in 1.5.5` are in a version that
-> isn't on the Releases page yet. The download is 1.5.4.
-
 ![The Wanderer panel listing the exits a Rhea can use, with jump range rings drawn from each exit on the map](docs/screenshot.png)
 
 ## What makes it different
@@ -122,13 +119,13 @@ The screenshot is read on your computer and is never saved or sent anywhere.
   never at the cost of an extra jump.
 - **More options** (the sliders button): the fatigue you already have and whether kickout
   stations are used. With a Black Ops ship, also whether midpoints keep out of incursions.
-- `New in 1.5.5` **Gate before first jump:** with a jump freighter or a Black Ops ship that starts in high-sec, the
+- **Gate before first jump:** with a jump freighter or a Black Ops ship that starts in high-sec, the
   first jump can be made from the system one stargate away when that saves a jump (Jita by gate to
   Perimeter, and the jumps from there). It is off until you switch it on under *More options*. When
   a gate would save a jump, a note under the route's totals says so: *Gate first* in that note
   switches it on, and *Jump from* the origin switches it back. The gate stays in high-sec and keeps
   out of a kill hotspot. Routes that use Home have none.
-- `Changed in 1.5.5` **High-sec destinations:** with a jump freighter or a Black Ops ship the destination can be in
+- **High-sec destinations:** with a jump freighter or a Black Ops ship the destination can be in
   high-sec. The last jump lands at an entrance, a system with a stargate into that high-sec, and the
   route shows the gates from there to the destination. The entrance is picked for safety first (its
   dock, its kills in the last hour and any kill hotspot on the gates behind it), then for its gates

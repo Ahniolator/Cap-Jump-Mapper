@@ -8,8 +8,6 @@ From 1.5.2 on, a section follows `docs/PATCH_NOTES.md`: one short line per chang
 
 ## 1.5.5 - 31 December 2026
 
-> **Pre-release:** Not on the Releases page yet.
-
 ### New
 
 - Added *Gate before first jump* under *More options*, starting a route with one stargate when that saves a jump.
