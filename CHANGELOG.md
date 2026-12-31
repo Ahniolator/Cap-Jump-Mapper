@@ -6,6 +6,15 @@ version matches `APP_VERSION` in `capjump/__init__.py`. The app shows these note
 From 1.5.2 on, a section follows `docs/PATCH_NOTES.md`: one short line per change, under *New*,
 *Changes* and *Fixes*.
 
+## 1.5.5 - 30 December 2026
+
+> **Pre-release:** Not on the Releases page yet.
+
+### Changes
+
+- One more jump to a high-sec entrance is now taken only when it saves 5 gates (was half a gate).
+- *Least fuel* now counts a route's jumps, not its light years, when picking a high-sec entrance.
+
 ## 1.5.4 - 13 December 2026
 
 ### Changes
