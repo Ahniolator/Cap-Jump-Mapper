@@ -203,6 +203,16 @@ Testing it needs no real map:
   competes with the others on its gates, and a waypoint is kept for up to `NAMED_GATES` (10) gates
   more than another would take. A high-sec origin in the same high-sec is flown by gate when no jump
   saves enough. From Home, the exit and the entrance are chosen together.
+- The same ships may start a route out of high-sec with one stargate (`highsec.gate_start`, the
+  *Gate before first jump* switch, `gate_first` in the settings, off by default): the first jump is
+  made from a system beside the origin, in high-sec and not a kill hotspot (`highsec.starts`), when
+  the route from there has a jump fewer and costs less by `highsec.cost`, the entrance's score for a
+  whole route, with the gate as one. With *Least fuel* it also has to use no more fuel. The systems
+  beside the origin share one search: from the first waypoint or destination back to them all
+  (`Planner.plans_to`), or with a destination in high-sec outward from them all to every entrance
+  (`Planner.reach_any`); the winner is then planned as any route. The window plans it for every
+  route, and shows it as a note with a link when the switch is off (`MainWindow.gate_start`,
+  `GateStart.used`). A route that uses Home has none.
 - Fatigue uses the ship's fatigue multiplier from the SDE: cooldown = max(fatigue/10, 1 + effLY),
   capped at 30 min; fatigue = max(fatigue, 10) × (1 + effLY), capped at 5 h.
 - Fuel bay: SDE attribute 1549, or `model.FUEL_BAY_M3` by ship group when the data file has

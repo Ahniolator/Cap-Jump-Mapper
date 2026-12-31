@@ -40,7 +40,7 @@ changing anything the user sees.
 - Enter and Tab both take the first listed match for part of a name (systems and ships), and
   Enter moves on when the next field is the obvious one (the origin to an empty destination,
   a new pilot's name to its skills).
-- A link in a line of text (*Clear*, *Set up in Settings*) is `theme.ACCENT_2`
+- A link in a line of text (*Clear*, *Set up in Settings*, *Gate first*) is `theme.ACCENT_2`
   without an underline.
 - Menu paths are written from the button: "☰ → Help → About".
 
@@ -63,7 +63,8 @@ One name per thing, in every label, tooltip and message:
   home") the trip is the one to the exit, so the exit column is *Exit* and only names it.
 - **Entrance** for the system a jump freighter's or a Black Ops' last jump lands in, with a
   stargate into the destination's high-sec. **Gates** for the stargate jumps from there
-  ("3 gates to Jita"): a *jump* is always by jump drive.
+  ("3 gates to Jita"): a *jump* is always by jump drive. The same word for the stargate
+  before the first jump ("1 gate to Perimeter", *Gate first*).
 - **Hole** for a wormhole connection on the chain; **chain** for the map's systems and holes
   together. A chain comes from the API or from a **screenshot**.
 
@@ -90,6 +91,11 @@ One name per thing, in every label, tooltip and message:
   (`MainWindow._sync_route_tools`). A setting that changes nothing for the ship in use
   is hidden too: *Avoid incursions* shows only with a Black Ops, the one ship that can
   land in an incursion.
+- What a switch that is off would change in this route is said where the route is: a
+  `theme.MUTED` note after the warnings under the totals, with a link that switches it ("A gate
+  to Perimeter saves 1 jump · *Gate first*"). Switched on, the same place says what it did and
+  has the link back ("Gating first saves 1 jump · *Jump from Jita*"). Nothing is said when it
+  would change nothing.
 - `.build-tmp/clutter/measure.py` counts what every screen draws (texts, colours, repeats,
   empty columns, greyed controls) and `report.py` flags the areas: run them after a change
   that adds something to a screen.

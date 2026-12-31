@@ -10,6 +10,11 @@ From 1.5.2 on, a section follows `docs/PATCH_NOTES.md`: one short line per chang
 
 > **Pre-release:** Not on the Releases page yet.
 
+### New
+
+- Added *Gate before first jump* under *More options*, starting a route with one stargate when that saves a jump.
+- Added a note under a route's totals when a gate first would save a jump, with a link to switch.
+
 ### Changes
 
 - One more jump to a high-sec entrance is now taken only when it saves 5 gates (was half a gate).
