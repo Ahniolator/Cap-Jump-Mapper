@@ -8,8 +8,6 @@ From 1.5.2 on, a section follows `docs/PATCH_NOTES.md`: one short line per chang
 
 ## 1.5.6 - 31 December 2026
 
-> **Pre-release:** Not on the Releases page yet.
-
 ### Changes
 
 - Every kill in the last hour now counts against a midpoint or a high-sec entrance (was none under 3 kills).
