@@ -49,6 +49,10 @@ never checks by itself.
   swaps the files and restarts. The old exe stays as `CapitalJumpPlanner.old.exe` until the new
   one has started. If the exe's folder is read-only (for example under Program Files), the app
   can't update itself.
+- A file of the swap that is in use (a virus scanner, Explorer, or the app reading a module
+  out of its own exe) is waited for, `updater.IN_USE_WAIT_S` in all. If it stays in use the
+  error names the file and, from Windows' Restart Manager, the program that has it
+  (`updater.in_use_by`).
 - `CHANGELOG.md` is packed into the exe. New sections are shown once after an update, and the
   whole file under ☰ → Help → What's new.
 

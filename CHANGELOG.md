@@ -6,6 +6,18 @@ version matches `APP_VERSION` in `capjump/__init__.py`. The app shows these note
 From 1.5.2 on, a section follows `docs/PATCH_NOTES.md`: one short line per change, under *New*,
 *Changes* and *Fixes*.
 
+## 1.5.7 - 1 January 2027
+
+> **Pre-release:** Not on the Releases page yet.
+
+### Changes
+
+- A failed update now names the program that has the app's file open.
+
+### Fixes
+
+- Fixed an update failing when the app's file was in use by another program for a moment.
+
 ## 1.5.6 - 31 December 2026
 
 ### Changes
