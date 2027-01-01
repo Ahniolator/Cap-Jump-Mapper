@@ -9,6 +9,9 @@ exit your chain opens into that your capital can fit through, and plans the jump
 [**Download for Windows**](https://github.com/Ahniolator/Cap-Jump-Mapper/releases/latest) · Free ·
 Nothing to install · Updates itself
 
+> **Pre-release:** Parts marked `Changed in 1.5.6` are in a version that isn't on the
+> Releases page yet. The download is 1.5.5.
+
 ![The Wanderer panel listing the exits a Rhea can use, with jump range rings drawn from each exit on the map](docs/screenshot.png)
 
 ## What makes it different
@@ -114,23 +117,25 @@ The screenshot is read on your computer and is never saved or sent anywhere.
 - **Map:** right-click a system to set it as the origin, destination or a waypoint.
 - **Dotlan links:** paste a Dotlan jump or range link into the route box to load its route and
   ship. The app shows what the link contains before anything changes.
-- **Optimize:** *Fewest jumps* or *Least fuel*. **Midpoints:** *Any midpoint*, *Prefer stations*
+- `Changed in 1.5.6` **Optimize:** *Fewest jumps* or *Least fuel*. **Midpoints:** *Any midpoint*, *Prefer stations*
   or *Stations only*. Midpoints with fewer kills and jumps in the last hour are preferred, but
-  never at the cost of an extra jump.
+  never at the cost of an extra jump. Every kill counts: of two midpoints alike, the one
+  with fewer is taken.
 - **More options** (the sliders button): the fatigue you already have and whether kickout
   stations are used. With a Black Ops ship, also whether midpoints keep out of incursions.
-- **Gate before first jump:** with a jump freighter or a Black Ops ship that starts in high-sec, the
+- `Changed in 1.5.6` **Gate before first jump:** with a jump freighter or a Black Ops ship that starts in high-sec, the
   first jump can be made from the system one stargate away when that saves a jump (Jita by gate to
   Perimeter, and the jumps from there). It is off until you switch it on under *More options*. When
   a gate would save a jump, a note under the route's totals says so: *Gate first* in that note
   switches it on, and *Jump from* the origin switches it back. The gate stays in high-sec and keeps
-  out of a kill hotspot. Routes that use Home have none.
-- **High-sec destinations:** with a jump freighter or a Black Ops ship the destination can be in
+  out of a kill hotspot; of two systems to gate to, the one with fewer kills is taken. Routes
+  that use Home have none.
+- `Changed in 1.5.6` **High-sec destinations:** with a jump freighter or a Black Ops ship the destination can be in
   high-sec. The last jump lands at an entrance, a system with a stargate into that high-sec, and the
   route shows the gates from there to the destination. The entrance is picked for safety first (its
-  dock, its kills in the last hour and any kill hotspot on the gates behind it), then for its gates
-  and jumps together: one more jump is taken only when it saves at least 5 gates. A waypoint with a
-  gate into that high-sec is the entrance used.
+  dock, its kills in the last hour, and the kills on the way to it and on the gates behind it),
+  then for its gates and jumps together: one more jump is taken only when it saves at least 5
+  gates. A waypoint with a gate into that high-sec is the entrance used.
 - **Alternative midpoints:** double-click a row in the table to see every other system that
   works as that jump, and the fuel each one adds or saves.
 - **Warnings:** a high-sec origin, a kickout dock, risky holes and a route that needs more

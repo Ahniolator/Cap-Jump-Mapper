@@ -186,16 +186,20 @@ Testing it needs no real map:
   (`routing.cyno_jammed`) they are no midpoint, no exit picked for a trip home or a
   contract, and not in a jump range. One the user names (a waypoint, the destination, the
   exit beside Home) is still planned, with a *No cyno* warning.
-- Kills and jumps in the last hour add to a midpoint's station penalty in steps
-  (`routing.KILL_STEPS`, `JUMP_STEPS`), never at the cost of a jump, and only while the
-  live data is under 2 hours old.
+- Kills and jumps in the last hour add to a midpoint's station penalty, never at the cost of a
+  jump, and only while the live data is under 2 hours old. Kills are a line through
+  `routing.KILL_POINTS` (3 kills a quarter point, 10 a half, 21 one, 50 two, level after):
+  every kill counts (`kill_penalty`), so of two midpoints alike the one with fewer is taken.
+  Jumps count in steps (`JUMP_STEPS`).
 - A jump freighter's or a Black Ops' route to high-sec (`highsec.py`, for the ships in
   `wanderer.GATE_GROUPS`) ends at an entrance: a system it can jump to with a stargate into the
   destination's high-sec, reached from there without leaving high-sec (`gate_tree`, the game's own
   safer route). Every entrance is scored in gates: its gates to the destination, `JUMP_GATES` (5)
-  per jump to it, and `RISK_GATES` (20) per penalty point of its dock, of its kills and jumps, and
-  of the kill hotspots on its gates (`gate_risk`: over 20 kills in a system between the entrance and
-  the destination). So one more jump is taken only when it saves at least 5 gates (level on the
+  per jump to it, and `RISK_GATES` (20) per penalty point of its dock, of its kills and jumps, of
+  the kills at the midpoints on the way to it (`Planner.reach_all`, so an entrance with fewer kills
+  isn't taken for a way there through more), and of the kills on its gates (`gate_risk`: every kill
+  in a system between the entrance and the destination, by `pass_penalty`: close to a gate a kill up
+  to a hotspot's 20, where a kill landed in is close to 2 gates). So one more jump is taken only when it saves at least 5 gates (level on the
   score, the fewer gates win), and a questionable dock or 10 kills is worth 10 gates or two jumps
   more to avoid. The jumps are those of the route as planned, with *Least fuel* too: each is a cyno.
   `Planner.reach` gives the jumps to every entrance from one search. The stop before the destination
@@ -207,7 +211,9 @@ Testing it needs no real map:
   *Gate before first jump* switch, `gate_first` in the settings, off by default): the first jump is
   made from a system beside the origin, in high-sec and not a kill hotspot (`highsec.starts`), when
   the route from there has a jump fewer and costs less by `highsec.cost`, the entrance's score for a
-  whole route, with the gate as one. With *Least fuel* it also has to use no more fuel. The systems
+  whole route, with the gate as one and `RISK_GATES` per `pass_penalty` point of the kills where
+  it leads (of two systems to gate to, the one with fewer). With *Least fuel* it also has to use no
+  more fuel. The systems
   beside the origin share one search: from the first waypoint or destination back to them all
   (`Planner.plans_to`), or with a destination in high-sec outward from them all to every entrance
   (`Planner.reach_any`); the winner is then planned as any route. The window plans it for every

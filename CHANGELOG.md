@@ -6,6 +6,17 @@ version matches `APP_VERSION` in `capjump/__init__.py`. The app shows these note
 From 1.5.2 on, a section follows `docs/PATCH_NOTES.md`: one short line per change, under *New*,
 *Changes* and *Fixes*.
 
+## 1.5.6 - 31 December 2026
+
+> **Pre-release:** Not on the Releases page yet.
+
+### Changes
+
+- Every kill in the last hour now counts against a midpoint or a high-sec entrance (was none under 3 kills).
+- Kills on the gates to a high-sec destination now all count against its entrance (was only over 20 kills).
+- Kills at the midpoints on the way to a high-sec entrance now count against that entrance.
+- *Gate before first jump* now counts the kills in the system it gates to, taking the one with fewer.
+
 ## 1.5.5 - 31 December 2026
 
 ### New
