@@ -12,11 +12,11 @@ From 1.5.2 on, a section follows `docs/PATCH_NOTES.md`: one short line per chang
 
 ### Changes
 
-- A failed update now names the program that has the app's file open.
+- A failed update now names the file that is in use and the program that has it open.
 
 ### Fixes
 
-- Fixed an update failing when the app's file was in use by another program for a moment.
+- Fixed an update failing while Windows Defender still had the downloaded file open.
 
 ## 1.5.6 - 31 December 2026
 

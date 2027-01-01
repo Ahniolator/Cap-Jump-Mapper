@@ -49,10 +49,13 @@ never checks by itself.
   swaps the files and restarts. The old exe stays as `CapitalJumpPlanner.old.exe` until the new
   one has started. If the exe's folder is read-only (for example under Program Files), the app
   can't update itself.
-- A file of the swap that is in use (a virus scanner, Explorer, or the app reading a module
-  out of its own exe) is waited for, `updater.IN_USE_WAIT_S` in all. If it stays in use the
-  error names the file and, from Windows' Restart Manager, the program that has it
-  (`updater.in_use_by`).
+- Windows Defender may keep the new exe open while it uploads it for analysis (event 2050 in
+  its Operational log), for longer than anyone waits: it can be read then, but not renamed.
+  So a download that can't be moved into place is copied there, and the file is removed at a
+  later start. A download that is already whole and verified is used again, not fetched again.
+- Any other file of the swap that is in use (Explorer, or the app reading a module out of its
+  own exe) is waited for, `updater.IN_USE_WAIT_S` in all. If it stays in use the error names
+  the file and, from Windows' Restart Manager, the program that has it (`updater.in_use_by`).
 - `CHANGELOG.md` is packed into the exe. New sections are shown once after an update, and the
   whole file under ☰ → Help → What's new.
 
